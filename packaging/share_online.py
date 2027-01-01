@@ -6,7 +6,7 @@ R=Path(__file__).resolve().parents[1]
 def digest(f):
     with f.open('rb') as h:return hashlib.file_digest(h,'sha256').hexdigest()
 def code_paths(mac=False):
-    common=['LICENSE','models.lock.json','docs/联网版.md','packaging/share_online.py',
+    common=['LICENSE','models.lock.json','docs/使用教程.md','packaging/share_online.py',
             'packaging/link_assets.py','src/online-assets.tsv','src/resource-index.tsv','notices/*']
     mac_files=['mac/*.go','mac/go.*','mac/*.py','mac/*.json','mac/YiShi.icns',
                'mac/embedded/*','mac/voice/*.py','mac/voice/*.cpp','mac/voice/*.json',
@@ -30,7 +30,7 @@ def codezip(target,mac=False):
     target.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(target,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=8) as z:
         for name,f in code_paths(mac):z.write(f,name)
-        if mac:z.writestr('README.md',(R/'docs/联网版.md').read_bytes())
+        if mac:z.writestr('README.md',(R/'docs/使用教程.md').read_bytes())
     return target
 def inspect(zpath,kind):
     with zipfile.ZipFile(zpath) as z:
@@ -79,7 +79,7 @@ def pack_mac(root,apps):
                 info.create_system=3;info.external_attr=((0o100755 if f==exe else 0o100644)<<16)
                 info.compress_type=zipfile.ZIP_DEFLATED
                 z.writestr(info,f.read_bytes())
-            z.writestr('使用说明.txt',('\ufeff一式 1.0.0 · 六测联网版 · macOS 13+ · '+label+'\n\n'
+            z.writestr('使用说明.txt',('\ufeff一式 1.0.0 · macOS 13+ · '+label+'\n\n'
                '影片预译的音频组件要求 macOS 13.4 或以上。先解压，再将一式.app 放入“应用程序”。这是本地开发试用版，未完成 Apple 开发者签名和公证，系统可能阻止打开。请保留系统保护。\n'
                '首次打开可试译和使用系统语音。在资源管理选择轻量中英、影片预译或全部可用组件。会优先检查本地文件，缺少时经 GitHub、PyPI 获取并校验。断开后可在相同位置重试。\n'
                '单独的朗读辅助程序随应用提供，不含模型或私人音视频。Mac 与 Windows 功能范围不同。此包已在 Windows 交叉构建核查，未在 Mac 真机验收。\n'
