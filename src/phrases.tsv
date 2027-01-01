@@ -1,0 +1,93 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 YiShi contributors
+# Lookup forms / meaning / usage / original sentence / original translation
+hello|hi	你好	打招呼用 Hi 更随意，接电话常说 Hello。	Hello, can you hear me?	你好，能听见我说话吗？
+good	好的，擅长的	be good at 后接名词或动名词。	She's good at telling stories.	她很会讲故事。
+morning	早晨	泛指早上用 in the morning，具体某天用 on。	Are you free on Friday morning?	你周五上午有空吗？
+good morning	早上好	问候时可直接在后面接对方的名字。	Good morning, how did you sleep?	早上好，昨晚睡得好吗？
+how are you	你好吗	回应近况后可以用 How about you? 反问。	How are you doing today?	你今天怎么样？
+how	怎么，如何	how to 后面用动词原形。	Can you show me how to use this?	你能教我怎么用这个吗？
+can	能，可以	后接动词原形，问句里放在主语前。	Can you hear me now?	现在能听见我说话吗？
+could	能否，可以吗	Could you 后接动词原形，语气委婉。	Could you say that again?	能再说一遍吗？
+could you	能请你……吗	后面接动词原形，用来礼貌地请求。	Could you send me the address?	能把地址发给我吗？
+would	会，愿意	would like to 后接动词原形，表达意愿。	I would like to try again.	我想再试一次。
+would you mind	你介意……吗	mind 后接动名词，回答 Not at all 表示不介意。	Would you mind opening the window?	能麻烦你开一下窗吗？
+mind	介意，留意	mind 后面接名词或动名词。	Do you mind waiting here?	你介意在这里等一下吗？
+speak|speaking|spoke	说话，讲某种语言	speak to someone 表示跟某人说话。	Could I speak to Sam, please?	我可以找萨姆说话吗？
+slowly	缓慢地	修饰动作，比较级用 more slowly。	Please read the last line slowly.	请慢慢读最后一行。
+hear|heard	听见	hear 强调听到的结果，listen to 强调主动去听。	I can barely hear you.	我几乎听不见你说话。
+listen|listening	听，倾听	后面跟对象时加 to。	Let's listen to it one more time.	我们再听一遍吧。
+repeat	重复	可直接接要重复的内容。	Could you repeat the last word?	能重复最后一个词吗？
+again	再一次	try again 表示再试一次。	Let's try again tomorrow.	我们明天再试试吧。
+understand|understood	理解，听懂	可以直接接名词，也可接疑问词引导的从句。	I understand what you mean now.	我现在明白你的意思了。
+mean|means|meant	意思是，意味着	mean to do 表示有意做某事。	What does this expression mean?	这个表达是什么意思？
+think|thought	认为，思考	think about 表示考虑某事。	I need a minute to think about it.	我需要一点时间想想。
+tell|told	告诉，讲述	tell someone something 的宾语先人后事。	Could you tell me the time?	能告诉我现在几点吗？
+say|said	说	引出说话内容时用 say，对某人说用 say to。	What did she say about the trip?	她怎么说这次旅行的？
+please	请，麻烦你	放在句首或句尾都能表示礼貌。	Please give me a second.	请稍等一下。
+wait|waiting	等，等待	等某个人用 wait for，等某事发生用 wait until。	I'll wait for you outside.	我在外面等你。
+hold on	稍等，别挂断	电话里很常用，也可以接 a second。	Hold on, I'll check the time.	等一下，我看看时间。
+a little	一点，稍微	修饰不可数名词或比较级。	Can we start a little earlier?	我们能早一点开始吗？
+help|helped	帮助	help someone with something 表示帮某人处理某事。	Could you help me with this form?	你能帮我填这张表吗？
+thank|thanks	感谢	thanks for 后接名词或动名词。	Thanks for calling me back.	谢谢你给我回电话。
+thank you	谢谢你	thank you for 后接感谢的原因。	Thank you for your patience.	谢谢你的耐心。
+sorry	抱歉，遗憾	be sorry for 可接名词或动名词。	Sorry for keeping you waiting.	抱歉让你久等了。
+sure	确定的，当然	make sure 后可接完整的句子。	Make sure the door is locked.	记得确认门锁好了。
+no problem	没问题	可以用来答应请求，也可回应道谢。	No problem, I can do that.	没问题，我可以办到。
+call|called|calling	打电话，通话	call someone 后面直接加人。	Can I call you after lunch?	午饭后我能给你打电话吗？
+call back	回电话	代词要放在 call 和 back 中间。	I'll call you back in ten minutes.	十分钟后我给你回电话。
+later	稍后，过一会儿	一段时间加 later 表示多久以后。	I'll send you the details later.	我晚点把具体信息发给你。
+phone	电话	on the phone 指在通电话。	I'm on the phone right now.	我现在正在打电话。
+connection	连接，联系	说通话信号不好可用 a bad connection。	The connection is a bit weak here.	我这里信号有点弱。
+break up|breaking up	声音断断续续，分开	通话时用进行时表示声音断续。	You're breaking up a little.	你那边声音有点断断续续。
+message	消息	send someone a message 表示给某人发消息。	Leave me a message if I'm out.	如果我不在，给我留条消息。
+meet|met	碰面，认识	约见面通常用 meet at 加地点，meet on 加日期。	Let's meet at the station.	我们在车站见吧。
+meeting|meetings	会议，碰面	have a meeting 表示开会，in a meeting 表示在开会。	Can we move the meeting to Friday?	能把会议改到周五吗？
+tomorrow	明天	直接作时间状语，前面通常不用介词。	I'll see you tomorrow morning.	明天早上见。
+today	今天	表示今天某个时间时可以直接说 later today。	Do you have time later today?	你今天晚点有空吗？
+tonight	今晚	作时间状语时前面不用介词。	Are you coming over tonight?	你今晚过来吗？
+afternoon	下午	泛指用 in the afternoon，今天下午说 this afternoon。	Let's talk this afternoon.	我们今天下午聊吧。
+time	时间，次数	have time to do 表示有时间做某事。	Do you have time to talk?	你有时间聊聊吗？
+available	有空的，可用的	be available for 后接活动，时间前可用 at。	Are you available for a quick call?	方便接个简短的电话吗？
+free	空闲的，免费的	be free to do 表示可以自由做某事。	I'm free after work.	我下班后有空。
+schedule	日程，安排	on schedule 表示按计划进行。	The train arrived on schedule.	火车准时到站了。
+plan|plans	计划	plan to 后接动词原形。	We plan to leave at nine.	我们计划九点出发。
+friend|friends	朋友	make friends with 表示与某人交朋友。	I'm meeting a friend for coffee.	我要去和一个朋友喝咖啡。
+coffee	咖啡	a coffee 在点单时指一杯咖啡。	Would you like some coffee?	想喝点咖啡吗？
+shop	商店，购物	go shopping 表示去购物。	The shop closes at six.	这家店六点关门。
+coffee shop	咖啡店	表示约在某处见面，地点常用 at。	There's a coffee shop near my office.	我办公室附近有家咖啡店。
+train	火车，训练	乘火车可以说 take the train 或 by train。	We took the last train home.	我们搭末班火车回了家。
+station	车站，站点	at the station 指在车站这个地点。	Meet me outside the station.	在车站外面等我。
+train station	火车站	询问路线可用 how to get to。	How far is the train station from here?	火车站离这里有多远？
+get to	到达	后接地点名词，到家直接说 get home。	How do I get to the airport?	我怎么去机场？
+beautiful	美丽的，出色的	放在名词前或 be、look 等动词后。	The lake looks beautiful in the moonlight.	月光下的湖面真美。
+moon	月亮	指地球的月亮时，前面通常加 the。	The moon is rising over the lake.	月亮正从湖面升起。
+water	水，浇水	指饮用水时通常不可数，量词可用 a glass of。	Could I have a glass of water?	能给我一杯水吗？
+light	光，轻的	名词可指光或灯，形容词可指重量轻。	Could you turn on the light?	能开一下灯吗？
+watch|watching	观看，留意	watch a film 指观看电影的过程。	We watched a film together.	我们一起看了一部电影。
+movie|movies|film|films	电影	看电影常说 watch a movie 或 see a film。	Which movie would you recommend?	你推荐哪部电影？
+language|languages	语言	讲某种语言用 speak，名称首字母大写。	What languages do you speak?	你会说哪些语言？
+learn|learning	学习	learn to 后面接动作，learn about 表示了解某事。	I want to learn to cook.	我想学做饭。
+practice|practise	练习	动词后接动名词。	I practice speaking English every day.	我每天练习说英语。
+read|reading	阅读	现在式和过去式拼写相同，读音不同。	I read for ten minutes every morning.	我每天早上读十分钟书。
+word|words	单词，话语	in other words 表示换句话说。	How do you pronounce this word?	这个单词怎么发音？
+translate|translated|translating	翻译	translate A into B 表示把 A 译成 B。	Could you translate this sentence into English?	能把这句话翻译成英语吗？
+translation	翻译，译文	a translation of 后接被翻译的内容。	Is there a Chinese translation of this book?	这本书有中文译本吗？
+example|examples	例子	for example 引出举例。	Can you give me another example?	你能再举个例子吗？
+sentence|sentences	句子	in a sentence 指在一个句子里。	Try using the word in a sentence.	试试看用这个词造句。
+improve|improving	改善，提高	improve 后面可直接接要提高的能力。	Listening helps me improve my pronunciation.	听力练习能帮助我改善发音。
+pronunciation	发音	可用 the pronunciation of 指某个词的读音。	Your pronunciation is getting clearer.	你的发音越来越清晰了。
+work|works	工作，起作用	work on 表示在做某件事或改进某方面。	I'm working on my listening skills.	我在练习听力。
+change|changes	改变，更改	change A to B 指把 A 改为 B。	Can we change the time?	咱们能改个时间吗？
+screen	屏幕	on the screen 表示显示在屏幕上。	Can you see my screen?	你能看到我的屏幕吗？
+settings	设置	软件里的设置通常使用复数形式。	Open the settings to change the language.	打开设置更改语言。
+select	选择	select 后面直接接要选择的对象。	Select a language from the list.	从列表里选择一种语言。
+open	打开，开着的	作动词时可直接接名词，作形容词可跟在 be 后。	Is the library still open?	图书馆还开着吗？
+save	保存，节省	save time 表示省时间，save changes 表示保存改动。	Remember to save your work.	记得保存你的工作成果。
+send|sent	发送	send someone something 等同于 send something to someone。	Please send me the link.	请把链接发给我。
+share|sharing	分享	share something with someone 表示和某人分享。	Can you share the file with me?	能把这个文件分享给我吗？
+look forward to	期待	to 在这里是介词，后接名词或动名词。	I look forward to seeing you again.	我期待着再次见到你。
+find out	弄清，查明	常接 what、when、why 引导的从句。	Let's find out what happened.	我们来弄清楚发生了什么。
+figure out	想明白，解决	代词放在 figure 与 out 之间。	Give me a minute to figure it out.	给我一分钟想明白。
+take care	保重，照顾	告别可单独使用，照顾某人加 of。	Take care of yourself.	照顾好自己。
+see you	再见	后面可以接 later、soon 或明确的时间。	See you next week.	下周见。

@@ -1,0 +1,625 @@
+File	文件
+Files	文件
+Edit	编辑
+View	视图
+Navigate	导航
+Window	窗口
+Windowed	窗口模式
+Full screen	全屏
+Fullscreen	全屏
+Tools	工具
+Tool	工具
+Format	格式
+Help	帮助
+Home	主页
+New	新建
+New file	新建文件
+New folder	新建文件夹
+New window	新建窗口
+New tab	新建标签页
+New project	新建项目
+New message	新消息
+New chat	新对话
+New game	新游戏
+Start game	开始游戏
+Continue game	继续游戏
+Load game	载入游戏
+Save game	保存游戏
+Game over	游戏结束
+Play again	再玩一次
+Play now	立即开始
+Resume game	继续游戏
+Quit game	退出游戏
+Exit game	退出游戏
+Main menu	主菜单
+Return to main menu	返回主菜单
+Back to menu	返回菜单
+Single player	单人游戏
+Singleplayer	单人游戏
+Multiplayer	多人游戏
+Online	在线
+Offline	离线
+Campaign	战役
+Difficulty	难度
+Easy	简单
+Normal	普通
+Hard	困难
+Challenge	挑战
+Level	等级
+Mission	任务
+Missions	任务
+Quest	任务
+Quests	任务
+Objectives	目标
+Rewards	奖励
+Inventory	物品栏
+Equipment	装备
+Abilities	能力
+Skills	技能
+Weapons	武器
+Armor	护甲
+Health	生命值
+Damage	伤害
+Speed	速度
+Strength	力量
+Attack	攻击
+Defense	防御
+Score	得分
+Time remaining	剩余时间
+Player	玩家
+Players	玩家
+Team	队伍
+Character	角色
+Map	地图
+World	世界
+Shop	商店
+Store	商店
+Achievements	成就
+Load	载入
+Retry	重试
+Restart	重新开始
+Paused	已暂停
+Paused game	游戏已暂停
+Skip	跳过
+Press any key to continue	按任意键继续
+Press any button to continue	按任意按钮继续
+Press any key to start	按任意键开始
+Press any key	按任意键
+Controls	操作
+Key bindings	按键绑定
+Keybindings	按键绑定
+Graphics	图形
+Graphics settings	图形设置
+Quality	质量
+Low	低
+Medium	中
+High	高
+Ultra	极高
+Resolution	分辨率
+Screen resolution	屏幕分辨率
+Display mode	显示模式
+Refresh rate	刷新率
+Frame rate	帧率
+Brightness	亮度
+Contrast	对比度
+Shadow quality	阴影质量
+Texture quality	纹理质量
+Borderless	无边框
+VSync	垂直同步
+Anti-aliasing	抗锯齿
+Sensitivity	灵敏度
+Mouse sensitivity	鼠标灵敏度
+Master volume	主音量
+Volume	音量
+Subtitles	字幕
+Voice	语音
+Voice chat	语音聊天
+Audio	音频
+Sound	声音
+Sound effects	音效
+Music	音乐
+Video	视频
+Videos	视频
+Photos	照片
+Pictures	图片
+Images	图像
+Image	图像
+Gallery	图库
+Media	媒体
+Mute	静音
+Unmute	取消静音
+Play	播放
+Pause	暂停
+Stop	停止
+Resume	继续
+Record	录制
+Recording	录制中
+Now playing	正在播放
+Playlist	播放列表
+Shuffle	随机播放
+Repeat	重复
+Next	下一步
+Previous	上一步
+Back	返回
+Forward	前进
+Go back	返回
+Go to	转到
+Open	打开
+Open file	打开文件
+Open folder	打开文件夹
+Open with	打开方式
+Open recent	打开最近的文件
+Open link	打开链接
+Open in new tab	在新标签页打开
+Open in browser	在浏览器中打开
+Open in a new window	在新窗口中打开
+Recent	最近使用
+Recents	最近使用
+Recent files	最近使用的文件
+Recent projects	最近的项目
+Recent activity	最近动态
+Projects	项目
+Project	项目
+Workspace	工作区
+Workspaces	工作区
+Dashboard	概览
+Overview	概览
+Summary	摘要
+Activity	动态
+Task	任务
+Tasks	任务
+My tasks	我的任务
+Favorites	收藏夹
+Pinned	已固定
+Pin	固定
+Unpin	取消固定
+Starred	已加星标
+History	历史记录
+Bookmarks	书签
+Collections	集合
+Reading list	阅读列表
+Save	保存
+Save as	另存为
+Save all	全部保存
+Save changes	保存更改
+Don't save	不保存
+Discard	放弃
+Discard changes	放弃更改
+Changes	更改
+Unsaved changes	未保存的更改
+No changes	无更改
+Saved	已保存
+All changes saved	所有更改已保存
+Export	导出
+Import	导入
+Upload	上传
+Download	下载
+Downloads	下载
+Download now	立即下载
+Upload files	上传文件
+Download file	下载文件
+Share	分享
+Print	打印
+Preview	预览
+Print preview	打印预览
+Page setup	页面设置
+Page	页面
+Pages	页面
+Close	关闭
+Close all	全部关闭
+Close tab	关闭标签页
+Close window	关闭窗口
+Minimize	最小化
+Maximize	最大化
+Restore	还原
+Restore defaults	恢复默认设置
+Reset	重置
+Reset to default	重置为默认值
+Exit	退出
+Quit	退出
+Undo	撤销
+Redo	重做
+Cut	剪切
+Copy	复制
+Copied	已复制
+Copy link	复制链接
+Copy code	复制代码
+Paste	粘贴
+Paste as plain text	粘贴为纯文本
+Delete	删除
+Remove	移除
+Rename	重命名
+Move	移动
+Move to	移至
+Duplicate	创建副本
+Add	添加
+Insert	插入
+Create	创建
+Create new	新建
+Select	选择
+Select all	全选
+Select a file	选择文件
+Select a folder	选择文件夹
+Clear	清除
+Clear all	全部清除
+Deselect	取消选择
+Find	查找
+Find next	查找下一个
+Find and replace	查找和替换
+Replace	替换
+Replace all	全部替换
+Search	搜索
+Search results	搜索结果
+No results	无结果
+No results found	未找到结果
+Nothing found	未找到内容
+Filter	筛选
+Filters	筛选条件
+Sort	排序
+Sort by	排序方式
+Group by	分组方式
+Refresh	刷新
+Reload	重新加载
+Check for updates	检查更新
+Update	更新
+Updates	更新
+Update now	立即更新
+Update available	有可用更新
+Install	安装
+Install now	立即安装
+Installation	安装
+Installed	已安装
+Uninstall	卸载
+Run	运行
+Debug	调试
+Build	构建
+Terminal	终端
+Console	控制台
+Output	输出
+Input	输入
+Problems	问题
+Source control	源代码管理
+Explorer	资源管理器
+Extensions	扩展
+Extension	扩展
+Plugins	插件
+Marketplace	应用市场
+Properties	属性
+Details	详细信息
+More details	更多详情
+More options	更多选项
+More	更多
+More actions	更多操作
+See all	查看全部
+View all	查看全部
+See more	查看更多
+Show more	显示更多
+Show less	收起
+Learn more	了解更多
+Read more	继续阅读
+Show	显示
+Hide	隐藏
+Hidden	已隐藏
+Expand	展开
+Collapse	折叠
+Zoom	缩放
+Zoom in	放大
+Zoom out	缩小
+Adjust	调整
+Fit to screen	适应屏幕
+Layout	布局
+Sidebar	侧边栏
+Toolbar	工具栏
+Menu	菜单
+Actions	操作
+Options	选项
+Preferences	偏好设置
+Settings	设置
+System settings	系统设置
+General settings	常规设置
+Advanced settings	高级设置
+Quick settings	快速设置
+General	常规
+Advanced	高级
+System	系统
+Display	显示
+Display settings	显示设置
+Screen	屏幕
+Appearance	外观
+Personalization	个性化
+Accessibility	辅助功能
+Theme	主题
+Color	颜色
+Colors	颜色
+Light	浅色
+Dark	深色
+Light mode	浅色模式
+Dark mode	深色模式
+Default	默认
+Automatic	自动
+Auto	自动
+Manual	手动
+Custom	自定义
+Customize	自定义
+Font	字体
+Font size	字号
+Text	文本
+Text size	文字大小
+Language	语言
+Languages	语言
+Language settings	语言设置
+English	英语
+Chinese	中文
+Chinese (Simplified)	中文（简体）
+Chinese (Traditional)	中文（繁体）
+Japanese	日语
+Korean	韩语
+Translate	翻译
+Translation	翻译
+Region	区域
+Keyboard	键盘
+Keyboard shortcuts	键盘快捷键
+Shortcuts	快捷键
+Mouse	鼠标
+Devices	设备
+Storage	存储
+Network	网络
+Network settings	网络设置
+Internet	互联网
+Connection	连接
+Connect	连接
+Disconnect	断开连接
+Connected	已连接
+Disconnected	已断开连接
+Connecting	正在连接
+Sync	同步
+Backup	备份
+Privacy	隐私
+Security	安全
+Privacy and security	隐私和安全
+Permissions	权限
+Notifications	通知
+Notification	通知
+Manage	管理
+Manage account	管理账户
+Account	账户
+Accounts	账户
+Account settings	账户设置
+Profile	个人资料
+Edit profile	编辑个人资料
+User	用户
+Users	用户
+Username	用户名
+User name	用户名
+Email address	电子邮箱
+Email	邮箱
+Password	密码
+Confirm password	确认密码
+Change password	修改密码
+Forgot password	忘记密码
+Forgot your password	忘记密码
+Remember me	记住我
+Sign in	登录
+Sign out	退出登录
+Sign up	注册
+Log in	登录
+Login	登录
+Log out	退出登录
+Logout	退出登录
+Register	注册
+Create account	创建账户
+Create an account	创建账户
+Verify	验证
+Verification code	验证码
+Billing	账单
+Subscription	订阅
+Subscribe	订阅
+Upgrade	升级
+Free	免费
+Pricing	价格
+Plan	方案
+Plans	方案
+Purchase	购买
+Buy now	立即购买
+Add to cart	加入购物车
+Cart	购物车
+Checkout	结账
+Order	订单
+Orders	订单
+Payment	付款
+Payment method	付款方式
+Total	合计
+Subtotal	小计
+Discount	折扣
+Price	价格
+Quantity	数量
+Shipping	配送
+Address	地址
+Contact us	联系我们
+About	关于
+About us	关于我们
+Version	版本
+What's new	更新内容
+Release notes	版本说明
+Feedback	反馈
+Report	报告
+Report a problem	报告问题
+Help center	帮助中心
+Support	支持
+Documentation	文档
+Getting started	入门指南
+Get started	开始使用
+Quick start	快速开始
+Guide	指南
+Tutorial	教程
+Welcome	欢迎
+Welcome back	欢迎回来
+Discover	发现
+Explore	探索
+Recommended	推荐
+Popular	热门
+Trending	趋势
+Today	今天
+Yesterday	昨天
+Tomorrow	明天
+This week	本周
+Last week	上周
+Last month	上个月
+Date	日期
+Time	时间
+Date modified	修改日期
+Time zone	时区
+Size	大小
+Type	类型
+Name	名称
+Title	标题
+Description	描述
+Status	状态
+Location	位置
+Path	路径
+File name	文件名
+File type	文件类型
+Folder	文件夹
+Desktop	桌面
+Documents	文档
+Recycle bin	回收站
+Trash	回收站
+Library	库
+Shared	已共享
+Private	私密
+Public	公开
+Personal	个人
+Business	商务
+Templates	模板
+Template	模板
+Use template	使用模板
+All	全部
+None	无
+Other	其他
+On	开启
+Off	关闭
+Enable	启用
+Disable	禁用
+Enabled	已启用
+Disabled	已禁用
+Available	可用
+Unavailable	不可用
+Ready	就绪
+Loading	正在加载
+Downloading	正在下载
+Installing	正在安装
+Processing	正在处理
+Waiting	正在等待
+Please wait	请稍候
+Complete	完成
+Completed	已完成
+Failed	失败
+Success	成功
+Error	错误
+Warning	警告
+Information	信息
+Something went wrong	出现了问题
+Try again	重试
+Please try again	请重试
+Access denied	拒绝访问
+Not found	未找到
+Yes	是
+No	否
+OK	确定
+Cancel	取消
+Apply	应用
+Apply changes	应用更改
+Confirm	确认
+Done	完成
+Finish	完成
+Allow	允许
+Deny	拒绝
+Accept	接受
+Decline	拒绝
+Agree	同意
+Allow all	全部允许
+Accept all	全部接受
+Reject all	全部拒绝
+Accept all cookies	接受所有 Cookie
+Continue	继续
+Continue reading	继续阅读
+Start	开始
+Proceed	继续
+Submit	提交
+Send	发送
+Send message	发送消息
+Reply	回复
+Reply all	全部回复
+Messages	消息
+Message	消息
+Inbox	收件箱
+Sent	已发送
+Drafts	草稿
+Spam	垃圾邮件
+Archive	归档
+Compose	写邮件
+Subject	主题
+Attachments	附件
+Contacts	联系人
+Calendar	日历
+Chat	聊天
+Friends	好友
+Following	正在关注
+Followers	粉丝
+Follow	关注
+Unfollow	取消关注
+Comments	评论
+Comment	评论
+Like	喜欢
+Post	发布
+Publish	发布
+Invite	邀请
+Join	加入
+Leave	离开
+Meeting	会议
+Camera	相机
+Microphone	麦克风
+Privacy policy	隐私政策
+Terms of service	服务条款
+Terms and conditions	条款和条件
+Required	必填
+Optional	可选
+Example	示例
+Examples	示例
+Code	代码
+Model	模型
+Model settings	模型设置
+Data	数据
+Analysis	分析
+Performance	性能
+Memory	内存
+Battery	电池
+Power	电源
+Power off	关机
+Shut down	关机
+Sleep	睡眠
+Restart now	立即重启
+Later	稍后
+Not now	暂不
+Maybe later	以后再说
+Got it	知道了
+No thanks	不了，谢谢
+Meeting Notes	会议纪要
+Project Files	项目文件
+Shared Files	共享文件
+Travel Photos	旅行照片
+Vacation Photos	度假照片
+This PC	此电脑
+My Pictures	我的图片
+My Documents	我的文档
+Work Files	工作文件
+Saved Games	保存的游戏
+Screen Recordings	屏幕录像
+Study Materials	学习资料
+New Text Document	新建文本文档
+System Tools	系统工具
+Backup Files	备份文件
+Archived Files	归档文件
+Program Files	程序文件
+Reference Materials	参考资料
+Camera Roll	本机照片

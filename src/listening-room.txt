@@ -1,0 +1,323 @@
+@长对话|改签那班早车
+A|Excuse me, I have a ticket for the eleven forty train to York. Is there any chance I could travel earlier?|你好，我买了十一点四十分去约克的票。还能改乘早一点的车吗？
+B|Let me have a look. Are you travelling on your own, or are these two tickets both yours?|我看看。你是一个人出行，还是两张票都是你的？
+A|One is for my daughter. She has an interview at the university, and they've just moved it forward.|有一张是我女儿的。她要去大学面试，刚收到通知说时间提前了。
+B|I see. There's a direct train in twenty minutes, but I can only find two seats in different carriages.|明白了。二十分钟后有一趟直达车，不过只剩两个不同车厢的座位。
+A|She's never been on this line before. Could we sit together if we took the next one instead?|她从没坐过这条线。要是坐再下一班，能坐在一起吗？
+B|Yes, although you'd have to change at Leeds. You'd only have seven minutes between trains.|可以，但得在利兹换乘，两班车只隔七分钟。
+A|With two suitcases, I'd rather not risk it. Is there a fee for changing our tickets?|我们带着两个箱子，我可不想冒险。改签需要收费吗？
+B|There's no change fee on your ticket. You'd just pay the difference, which comes to eight pounds for the two of you.|你的票免改签费，只要补差价，两个人一共八英镑。
+A|Let's take the direct train, then. Would you mind writing down the carriage numbers for us?|那就改直达车吧。能麻烦你帮我们写一下车厢号吗？
+B|Hold on. Someone just released two seats at the back of carriage six. I'll reserve those now.|等一下。刚好有人退了六号车厢后排的两个座位，我现在就订。
+A|That's a relief. Does the new train leave from the same platform as our original one?|太好了。新车次还在原来那个站台出发吗？
+B|No, you'll need platform nine. Take the lift behind the bookshop and turn right at the top.|不是，要去九号站台。坐书店后面的电梯，上去右转。
+A|Perfect. I'll let my daughter know. She's still in the café looking after our bags.|好，我去告诉女儿。她还在咖啡馆看行李。
+B|You have plenty of time. Here are your tickets, and please wish her good luck with the interview.|时间还很充裕。拿好车票，代我祝她面试顺利。
+@长对话|在机场找回一只旧箱子
+A|I've been waiting for half an hour, and the belt has stopped. Is there another place I should check?|我等了半小时，传送带都停了。还有别的地方需要去找吗？
+B|Possibly. If your bag has a long strap, it may have been taken to the counter for unusual items.|有可能。行李要是有长背带，可能被送去特殊行李柜台了。
+A|It's actually a hard suitcase, dark green with a red handle. It belonged to my grandfather.|其实是个硬壳箱，深绿色，红色提手。那是我外公留下来的。
+B|Do you still have your baggage receipt? It should be the little sticker on the back of your boarding pass.|行李托运单还在吗？应该是登机牌背面那张小贴纸。
+A|Here it is. I checked the suitcase in at Bristol and changed planes in Amsterdam.|在这儿。我从布里斯托尔托运的，在阿姆斯特丹转机。
+B|The system shows it arrived ten minutes ago. Could someone have picked it up by mistake?|系统显示十分钟前已经到了。会不会有人拿错了？
+A|There's a similar one over there, but the handle is black. I didn't want to open it.|那边有一个很像，提手是黑色的。我没敢打开。
+B|You did the right thing. I'll compare its tag with the reports at the other desk.|这样做对。我拿标签去跟另一个柜台的报失记录核对一下。
+A|If mine doesn't turn up today, can you send it to my hotel? I'm leaving town on Friday.|要是今天找不到，能送去我住的酒店吗？我周五就要离开。
+B|Of course. Could you fill in this form with both the hotel address and a phone number that works here?|当然可以。请在表格上写好酒店地址和在当地能打通的电话号码。
+A|Wait, the man by the exit is waving at us. I think that's my suitcase next to him.|等等，出口那个男士在向我们招手。他旁边那个好像就是我的箱子。
+B|Let's check the numbers before you take it. Yes, this one definitely belongs to you.|拿走之前先核一下编号。没错，这个就是你的。
+@长对话|租房看房与押金
+A|Thanks for meeting me after work. The flat looks brighter than it did in the photos.|谢谢你下班后还来带我看房。房子比照片里亮堂。
+B|The living room faces west, so it gets the afternoon sun. The bedrooms stay quite cool in summer.|客厅朝西，下午有阳光。卧室夏天还挺凉快的。
+A|I work from home twice a week. Could we close the windows for a moment and listen to the traffic?|我每周有两天居家办公。能把窗户关一下，听听外面的车声吗？
+B|Certainly. There used to be a bus stop right outside, but they moved it round the corner in April.|当然。以前楼下就有公交站，四月搬到拐角了。
+A|That's surprisingly quiet. I noticed a small mark on the ceiling near the kitchen door. Was there a leak?|真没想到这么安静。我注意到厨房门旁的天花板上有块印子，之前漏过水吗？
+B|The upstairs washing machine broke last winter. The pipe was fixed, and the owner will repaint that area next week.|楼上的洗衣机去年冬天坏了。管子已经修好，房东下周会把那里重新刷一下。
+A|Would you be able to put that in writing? I'd also like to know exactly what the monthly rent covers.|可以把这件事写下来吗？我还想知道月租具体包括哪些费用。
+B|Water and the building service charge are included. Electricity and internet would be in your name.|水费和物业费都包含在内。电费和网络要用你的名字开户。
+A|The advertisement mentioned a deposit. Would I need to pay it before I see the agreement?|广告上提到了押金。需要在看到合同之前就交吗？
+B|No, I'll send you a draft tonight. Take your time reading it, and call me if anything is unclear.|不用，我今晚把合同草稿发给你。慢慢看，有疑问就打电话给我。
+A|One last thing. Could my sister come back with me on Saturday morning to measure the desk space?|最后还有一件事。我姐姐周六上午能和我再来一次，量一下放书桌的位置吗？
+B|Ten would work well. I'll bring a tape measure and the latest electricity bill so you can estimate the cost.|十点可以。我带把卷尺和最近的电费单，你也好估算开支。
+@长对话|项目会上重新排期
+A|Before we discuss the launch date, can we look at what happened in yesterday's trial?|讨论上线日期之前，能先看看昨天试用的情况吗？
+B|Sure. Most people finished the first task, but nearly half of them missed the button for saving their work.|可以。大多数人完成了第一项任务，但将近一半的人没找到保存按钮。
+A|Did they mention the wording, or was it more about where we'd put it?|他们提到按钮的文案了吗，还是说主要是位置的问题？
+B|A couple of people expected it beside the title. One person actually closed the window to find out if it saved automatically.|有几个人觉得它应该在标题旁边。还有人直接关掉窗口，想看看会不会自动保存。
+A|That sounds familiar. We got the same comment during the first round, didn't we?|这话听起来挺耳熟。第一轮也有人这么说过，对吧？
+B|We did, but at the time we thought a short introduction would solve the problem.|是的，但我们当时以为加一段简短的引导就能解决。
+A|What if we move the button today and invite five of those people back on Thursday?|要不今天把按钮移一下，周四再请其中五个人回来试试？
+B|I can do that. The only concern is that our translator won't be available until Friday afternoon.|可以。唯一的问题是翻译同事要到周五下午才有空。
+A|Let's keep the existing words for the trial. That way we'll know whether the new position makes a difference.|这次试用先保留原文案。这样就知道换位置有没有效果了。
+B|Good point. We can still show a working version on Monday, even if the public release has to wait.|有道理。即使要推迟公开发布，周一还是能演示可用的版本。
+A|I'll tell the sales team that Monday is a demonstration. Could you send me the results by noon on Friday?|我去告诉销售团队周一是演示。你能在周五中午前把结果发我吗？
+B|Yes. I'll include the time people took as well as the number who found the button without asking.|可以。我会附上每个人的用时，以及不用求助就找到按钮的人数。
+@长对话|蓝牙耳机为什么没有声音
+A|Can you hear me now? I can see your lips moving, but all I hear is a faint clicking sound.|现在能听到我吗？我能看见你在说话，可只听见轻微的咔嗒声。
+B|I can hear you perfectly. Are you still using the speakers on your laptop?|我听你说话很清楚。你还在用笔记本自带的扬声器吗？
+A|No, I just connected my new headphones. Music was playing through them a minute ago.|没有，我刚连上新耳机。一分钟前还在用它听歌。
+B|Open the sound menu inside the call. What does it say next to the little picture of a speaker?|打开通话里面的声音菜单。小喇叭图标旁边写着什么？
+A|It says monitor. That's strange. I unplugged that screen yesterday and put it away.|写的是显示器。真奇怪，我昨天就拔掉那块屏幕收起来了。
+B|Try selecting your headphones in that box. There's a separate box below it for the microphone.|在那个框里试着选你的耳机。下面另一个框是单独选麦克风的。
+A|There you are! Your voice is clear now. Should I change the microphone as well?|听到了！你声音现在很清楚。麦克风也要换吗？
+B|Only if you want to. Tap the side of your headset gently and see whether the green bar moves.|看你想用哪个。轻碰一下耳机侧面，看看绿色的条动不动。
+A|Nothing happened until I spoke near the keyboard. So I've been using the computer microphone all along.|直到我靠近键盘说话才有反应。原来我一直在用电脑麦克风。
+B|That explains why we could hear every key you pressed. Switch it over and say a few words.|难怪刚才你每敲一下键盘我们都听得见。切换一下再说几句话。
+A|How does this sound? I'm walking across the room to close the door.|现在怎么样？我正走到房间另一头去关门。
+B|Much better. Let's leave those settings alone and get back to planning the trip.|好多了。设置就这样吧，咱们接着商量旅行的事。
+@长对话|第一次参加读书会
+A|Is this where the Thursday reading group meets? I might be a little early.|这里是周四读书会的活动地点吗？我可能到早了。
+B|You're in the right place. Would you help me put these chairs in a circle while we wait?|你找对了。趁人还没来齐，能帮我把这些椅子摆成一圈吗？
+A|Of course. I should probably admit that I haven't finished the book. I still have two chapters left.|当然。先坦白一下，我还没看完这本书，剩最后两章。
+B|Don't worry. Tonight we're only talking about the first half. We save the ending for the second meeting.|别担心，今晚只讨论前半本。我们会把结局留到第二次活动。
+A|What a relief. I kept going back to the scene where the little girl hides her father's watch.|那我就放心了。小女孩藏起父亲手表的那段，我来回看了好几遍。
+B|I marked that page too. At first I thought she was angry with him for missing her birthday.|我也标了那一页。起初我以为她在生父亲的气，因为他错过了她的生日。
+A|That's what I thought until I read the letter in the kitchen. Maybe she just wanted him to stay a little longer.|读到厨房里的信之前我也这样想。也许她只是希望父亲能多留一会儿。
+B|Would you feel comfortable sharing that idea with everyone? It's a lovely way to open the discussion.|你愿意把这个想法讲给大家听吗？用它来开场会很好。
+A|I could read the paragraph aloud, as long as someone else asks the first question.|我可以把那一段念出来，只要有人愿意先提第一个问题。
+B|I'll do that. We usually take a short break at eight, and there's tea on the table by the window.|我来提问吧。我们一般八点休息一会儿，窗边的桌上有茶。
+A|Great. How many cups should I put out? I've counted twelve chairs.|好。要摆几个杯子呢？我数了一下，有十二把椅子。
+B|Make it thirteen. The librarian always says she's too busy to join us, but she never misses the tea.|摆十三个吧。图书管理员总说她太忙来不了，但每次喝茶都少不了她。
+@长对话|把点错的菜换回来
+A|Excuse me, I think there might have been a mix-up with our order.|打扰一下，我们的菜好像上错了。
+B|I'm sorry about that. Which dish were you expecting?|真抱歉。您原本点的是哪道菜？
+A|I ordered the mushroom noodles without meat, and my friend asked for the chicken rice with extra vegetables.|我要了不加肉的蘑菇面，我朋友点了鸡肉饭，还要多加蔬菜。
+B|Let me check the slip. It looks as if these two bowls belong to the table by the door.|我查一下点菜单。这两碗好像是靠门那桌点的。
+A|I thought that might be the case. We haven't touched either of them.|我也觉得有这个可能。这两碗我们都没动过。
+B|I'll take them back. Would you like some bread while you wait? The kitchen is quite busy today.|我把它们撤掉。等待的时候要来点面包吗？今天厨房挺忙。
+A|Thank you. We have tickets for a play at seven. Do you think we'll have enough time?|谢谢。我们买了七点的戏票。你觉得时间来得及吗？
+B|The theatre is just across the square, isn't it? I can ask the kitchen to prepare your dishes next.|剧院就在广场对面，对吧？我可以请厨房下一单就做你们的。
+A|That would be great. Could you bring the bill with the food so we can pay before we finish?|那太好了。上菜时能把账单一起拿来吗？这样我们可以边吃边结账。
+B|Certainly. Would you like to pay together or separately?|当然可以。你们一起结账还是分开付？
+A|Separately, please. We can split the cost of the tea down the middle.|分开付吧。茶钱我们俩平分。
+B|The tea is on the house today. Thank you for being so understanding.|今天的茶由我们请客。谢谢你们的体谅。
+@长对话|第一次见面试官
+A|Thanks for coming in, Nina. What made you apply for the position at our museum?|妮娜，感谢你来面试。是什么促使你申请我们博物馆的职位？
+B|Last summer I volunteered at a library. My favourite part was helping children turn questions into small research projects.|去年夏天我在图书馆做志愿者。最喜欢的事就是帮孩子们把好奇的问题变成小研究项目。
+A|Can you give me an example of a question that took you somewhere unexpected?|能举个例子吗？有没有哪个问题把你带到了意想不到的地方？
+B|A boy asked why all the old photographs of our street showed the same shop with a different name.|一个男孩问，为什么老街照片里同一家店总是挂着不同的招牌？
+A|That sounds like something our visitors might ask. How did you go about finding the answer?|这倒像是我们的参观者会问的问题。你们是怎么找答案的？
+B|We looked through old newspapers and interviewed a retired baker. It turned out the shop had changed hands five times.|我们翻了旧报纸，还采访了一位退休面包师。原来那家店换过五次主人。
+A|I imagine that took a while. How would you handle it if a whole class arrived with questions like that?|这应该挺费时间的。如果一整个班都带着这样的问题来，你会怎么处理？
+B|I'd group similar questions together and give each team a different source to explore. Then we'd compare what they found.|我会把相似的问题归类，让每组查不同的资料，最后一起比较他们的发现。
+A|Our weekend workshops get very busy. How comfortable are you speaking to parents as well as students?|我们的周末工作坊很忙。除了学生，你和家长交流起来自在吗？
+B|I used to find that difficult, so I started giving a short introduction at the beginning of every library event.|以前我觉得很难，所以我开始在每次图书馆活动前做一个简短介绍。
+A|Thank you. Is there anything you'd like to ask before we finish?|谢谢。结束之前，你还有什么想问的吗？
+B|Yes. Would I have a chance to observe an experienced guide before running a workshop on my own?|有的。在我独立带工作坊之前，有机会先观摩资深讲解员的工作吗？
+@长对话|和邻居借一台相机
+A|I hate to ask at such short notice, but would you mind lending me your camera this afternoon?|这么临时才来问有点不好意思，今天下午能借我用一下你的相机吗？
+B|That depends. Are you planning another adventure near the river?|那要看情况了。你又打算去河边探险吗？
+A|Nothing quite so exciting. My brother is opening his bakery, and the photographer has called in sick.|没那么刺激。我哥哥的面包店开业，摄影师却因病来不了了。
+B|In that case, take the small lens as well. It works beautifully indoors, especially near a window.|那也把小镜头带上。它在室内拍得特别好，尤其是窗边。
+A|I was hoping you could show me how to change it. I've only ever used my phone.|我正想请你教我怎么换。我一直只用手机拍照。
+B|Press this button and turn the lens gently to the left. Now line up the two white dots.|按下这个按钮，把镜头轻轻向左转。现在对齐两个白点。
+A|Like this? I heard a click, so I think it's in place.|这样吗？我听到咔嗒一声，应该装好了吧。
+B|Exactly. The battery is full, but you'll need a memory card. Mine has last week's wedding photos on it.|没错。电池是满的，不过你得自备存储卡。我的卡里还有上周的婚礼照片。
+A|I'll pick one up on the way. Do you need the camera back tonight?|我路上买一张。你今晚就要拿回相机吗？
+B|Tomorrow morning is fine. I'd love to see a picture of that enormous cake he was talking about.|明早还就好。我很想看看他之前说的那个超大蛋糕的照片。
+A|I'll bring you a slice if there's any left. Do you prefer chocolate or lemon?|如果还有剩，我给你带一块。你喜欢巧克力还是柠檬味？
+B|Lemon, please. And take a photo of your brother before the first customers come in. He'll want to remember that moment.|柠檬味的吧。第一批客人进门前给你哥哥拍张照，他一定会想记住那一刻。
+@长对话|夜里抵达小旅馆
+A|Hello, I'm sorry we're so late. Our ferry was delayed by the fog.|你好，真抱歉这么晚才到。我们的渡轮因为雾晚点了。
+B|That's all right. We kept the desk open for you. Is the booking under the name Chen?|没关系。我们特意留在前台等你们。是陈女士订的房吗？
+A|Yes, two rooms for three nights. We asked for rooms next to each other if possible.|对，两间房住三晚。我们希望尽量安排相邻的房间。
+B|I've put you on the second floor, just opposite each other. Would that be all right?|我给你们安排在二楼，两间房正对着，可以吗？
+A|That's perfect. Is there anywhere nearby that's still serving food?|太好了。附近还有哪里能吃上饭吗？
+B|The restaurant closed at nine. There's usually a food truck near the harbour, but it doesn't come on Tuesdays.|餐厅九点就关门了。港口附近一般有辆餐车，不过周二不来。
+A|Of course it had to be Tuesday. Is there a kettle in the room? We've got some instant soup.|偏偏今天就是周二。房间里有电热水壶吗？我们带了速溶汤。
+B|There is. I can also bring you a basket of bread and a few apples from the kitchen.|有的。我还可以去厨房拿一篮面包和几个苹果给你们。
+A|That would be lovely. What time does breakfast start tomorrow? We're catching the first boat to the island.|那就太好了。明天几点开始供应早餐？我们要赶第一班船上岛。
+B|Normally at seven thirty, but we can leave a packed breakfast outside your door at six.|通常是七点半，不过我们可以六点把打包好的早餐放在门口。
+A|Thank you. Could you leave out the coffee? We'll pick that up at the pier.|谢谢。咖啡就不用准备了，我们在码头买。
+B|No problem. Here are your keys. If the fog clears tonight, look out for the lighthouse from your balcony.|没问题。这是钥匙。如果今晚雾散了，记得从阳台看看灯塔。
+@长对话|讨论一份不一致的数据
+A|I've just read your survey report. Can we go over the figures on the second page together?|我刚读完你的调查报告。咱们能一起过一下第二页的数据吗？
+B|Of course. Are you looking at the chart showing how people get to work?|当然。你在看大家上班出行方式的那张图吗？
+A|Yes. The bars add up to more than a hundred percent, and I can't work out why.|是的。柱状图的百分比加起来超过了百分之百，我想不明白为什么。
+B|We let people choose more than one answer. Someone who cycles to the station and then takes a train would appear twice.|我们允许多选。有人骑车到车站再换火车，就会被统计两次。
+A|That makes sense. We should mention it directly under the chart so the reader doesn't have to guess.|这样就说得通了。我们应该在图下面直接说明，免得读者猜。
+B|Agreed. Would it help to show the number of people instead of percentages?|同意。把百分比改成人数会不会更好？
+A|I'd keep the percentages because we're comparing three towns with very different populations.|我倾向于保留百分比，因为我们在比较三个人口规模相差很大的城镇。
+B|Good point. The other thing I was unsure about was how to handle people who work entirely from home.|有道理。还有一个让我拿不准的问题，就是完全居家办公的人该怎么处理。
+A|Could we give them a separate row? They're a small group this year, but that could change.|能给他们单列一行吗？今年人数少，以后可能会变。
+B|I'll add that now. I also want to check whether the figures for last year used the same definition.|我现在就加。我还想查一下去年的数字是不是用了同样的定义。
+A|If they didn't, let's leave out the comparison and explain the difference in a note.|如果不同，就先不做比较，用一条注释解释差异。
+B|I'll have a revised version ready by four. Thanks for catching that before it went to print.|四点前我会准备好修订版。谢谢你在印刷之前发现了这个问题。
+@长对话|错过包裹后的电话
+A|I'm calling about a delivery I missed this morning. The card says I can collect it after two.|我想问一下今天上午没收到的快递。通知卡上说两点后可以自取。
+B|Let me check that for you. Could you read out the last four digits under the barcode?|我帮你查一下。能念一下条形码下面最后四位数字吗？
+A|Nine, six, three, zero. The card was left at my office, but I ordered the parcel for my parents.|九六三零。通知卡留在我办公室，但这个包裹是我给父母订的。
+B|It's at the collection point on East Street. We're open until six this evening.|包裹在东街自提点。今天晚上营业到六点。
+A|I won't be able to get there before you close. Could my father pick it up instead?|我关门前赶不过去。能让我父亲代取吗？
+B|Yes, provided you authorise him first. There's a link in the delivery confirmation for that.|可以，不过需要你事先授权。派送确认信息里有一个授权链接。
+A|I can do that now. Does he need the original card, or will a photograph of it be enough?|我现在就可以授权。他需要通知卡原件，还是拍张照片就够了？
+B|He can show the collection code on his phone. Please remind him to bring identification as well.|他可以出示手机上的取件码。请提醒他带上身份证明。
+A|My mother says the parcel may be quite heavy. Is there somewhere to park close to the entrance?|我母亲说包裹可能挺沉的。入口附近有停车的地方吗？
+B|There's a loading area behind the building. He can pull in there for up to fifteen minutes.|楼后面有个装卸区，可以在那里停留十五分钟。
+A|Great. If he can't make it today, how long will you hold it for us?|好。如果他今天也赶不过去，包裹能保留多久？
+B|Until Friday evening. After that it goes back to the sender, so do give us a call if you need longer.|保留到周五晚上。之后会退回寄件人。如果需要更久，请一定打电话告诉我们。
+@考试听力|高考模拟 · 校车改线
+A|Good morning, everyone. I have a short announcement about our class visit to the science centre this Saturday.|同学们早上好。关于本周六全班去科学中心参观的活动，我有一个简短通知。
+A|The coach company called last night to tell us that the road outside the school will be closed for repairs.|客车公司昨晚打来电话，说学校门口的路要封闭维修。
+A|Instead of waiting at the main gate, please meet outside the public library, opposite the swimming pool.|请不要在学校正门等车，改到游泳池对面的公共图书馆外集合。
+A|The driver wants to leave at a quarter past eight. Please get there fifteen minutes before that so I can check the list.|司机希望八点一刻出发，请提前十五分钟到场，方便我点名。
+A|When we arrive, a guide will take us to see an exhibition of machines that can build small wooden houses.|到达后，讲解员会带我们参观一个展览，展示能建造小木屋的机器。
+A|After lunch you'll work in pairs to make a bridge out of paper. Bring a pencil, but leave your scissors at home.|午饭后大家两人一组用纸搭桥。请带一支铅笔，剪刀留在家里。
+A|The centre will provide everything else, including a notebook for recording your ideas and measurements.|其他东西由中心提供，包括一本用来记录想法和测量结果的笔记本。
+A|We'll be back by four, just in time for those of you who have football practice at half past four.|我们四点前就会回来，有些同学四点半要参加足球训练，正好赶得上。
+?Where will the class meet?|At the school gate|Outside the library|Inside the pool|1|学校门前修路，集合点改到图书馆外，游泳池只是方位参照。
+?When should the students arrive?|8:00|8:15|8:30|0|客车八点一刻发车，需提前十五分钟点名。
+?What should each student bring?|Scissors|A notebook|A pencil|2|铅笔要自己带，笔记本由中心提供。
+@考试听力|高考模拟 · 一次被改变的比赛
+A|Tom, I heard your team won a prize at the weekend. Was it for the video about the school garden?|汤姆，听说你们队周末获奖了，是拍学校花园的那段视频吗？
+B|We wanted to make that one, but the rain never stopped. We ended up filming the people who prepare our school lunches.|本来是想拍那个的，但雨一直不停。最后拍的是给学校准备午饭的人。
+A|How did you get permission to go into the kitchen? I thought it was closed to students.|你们怎么获准进厨房的？我以为学生不能进去。
+B|Our teacher spoke to the head cook. She said we could come in before breakfast if we wore the right clothes.|我们老师找了厨师长。她说只要穿好规定的衣服，就可以在早餐前进去。
+A|Did you have to get up terribly early?|那你们是不是起得特别早？
+B|We arrived at six, and they were already making soup. I'd never realised how much work went into a single meal.|我们六点到，他们已经在煮汤了。我以前真不知道做一顿饭要花这么多功夫。
+A|Which part of the project did you enjoy most? I know you're good at editing.|你最喜欢这个项目的哪一部分？我知道你剪辑很在行。
+B|This time I let Emma do the editing. I loved interviewing the cooks and hearing what they liked to eat at home.|这次我让艾玛剪辑。我最喜欢采访厨师，听他们说在家爱吃什么。
+A|Will the school show the film at the meeting on Friday?|学校会在周五的集会上放这部片子吗？
+B|Only a short clip. The whole film will be on the school website from Monday, with extra photographs that Emma took.|只放一小段。周一学校网站会上线全片，还有艾玛拍的其他照片。
+?Why did the team change its subject?|Bad weather|A broken camera|A late arrival|0|持续下雨让最初的花园拍摄计划无法执行。
+?What did Tom like doing most?|Taking photos|Editing the film|Interviewing the cooks|2|他擅长剪辑，但这次把剪辑交给了艾玛，自己更享受采访。
+?Where can students watch the full film?|At Friday’s meeting|On the school website|In the kitchen|1|周五只播片段，周一网站才会上线全片。
+@考试听力|四级模拟 · 校园共享工具
+A|Welcome back to Campus Radio. Our guest today is Leo Park, who runs a rather unusual library in the student centre.|欢迎回到校园电台。今天的嘉宾是利奥·帕克，他在学生活动中心经营着一家特别的图书馆。
+B|We have shelves and a borrowing system, but you won't find many books. We lend tools, camping equipment and even sewing machines.|我们有架子，也有借用系统，却没多少书。我们外借工具、露营装备，甚至缝纫机。
+A|What made you think students would be interested in borrowing those things?|你怎么想到学生会对借这些东西感兴趣？
+B|When my desk broke, I bought a drill to fix it. A week later I discovered that three neighbours had done exactly the same thing.|我的书桌坏了，我买了把电钻来修。一周后才发现三个邻居也各自买了电钻。
+A|So there were four drills in one hallway, and hardly anyone was using them.|也就是说，一条走廊就有四把电钻，却几乎没人用。
+B|Exactly. At first we just shared a list of what we owned. The real change came when the university offered us a room.|没错。起初我们只共享了一份物品清单。真正的转变发生在学校给了我们一间房之后。
+A|Do you charge students for using the service?|学生使用这项服务需要付费吗？
+B|Borrowing is free. We ask for a small deposit on expensive items, and return it when the equipment comes back in good condition.|借用免费。贵重物品需要交少量押金，完好归还后就退还。
+A|What has been the biggest surprise since you opened?|开办以来最让你意外的是什么？
+B|People often stay to teach each other how to do things. We're now looking for volunteers to run repair workshops on Wednesday evenings.|大家常常留下来互相传授技能。现在我们正招募志愿者，在周三晚上带维修工作坊。
+?What first gave Leo the idea?|Unused tools near his room|A radio interview|An expensive camping trip|0|几名邻居重复购买同类工具，启发了共享计划。
+?When is money requested?|For every workshop|For late bookings|When borrowing costly equipment|2|昂贵物品需要押金，正常归还后退还。
+?What is Leo planning to organise?|A book exchange|Repair workshops|A weekly radio show|1|最后提到招募志愿者，计划在周三晚上开展维修活动。
+@考试听力|六级模拟 · 城市夜间温度
+A|Two neighbourhoods can share the same weather forecast and still feel quite different after sunset.|两个社区即使收到相同的天气预报，日落后的体感也可能截然不同。
+A|A group of geography students wanted to understand why. They attached temperature sensors to bicycles and followed fixed routes through the city.|一群地理专业的学生想弄清原因。他们把温度传感器装在自行车上，沿固定路线穿行于城市。
+A|Their first results appeared to show that streets lined with trees were consistently cooler than streets without them.|初步结果似乎表明，绿树成荫的街道总比没有树的街道凉快。
+A|However, most of the tree-lined streets were also close to the river. The students could not tell which feature was responsible for the difference.|然而，多数林荫街道也靠近河流。学生们无法判断到底是哪种因素造成了温差。
+A|They redesigned the study, comparing pairs of streets at similar distances from the water and measuring them at the same time.|于是他们重新设计研究，把距河流远近相似的街道配成对，同时测量。
+A|The temperature gap became smaller, although it did not disappear. Streets with large areas of uncovered parking remained warm for several hours.|温差变小了，却并未消失。露天停车场面积大的街道在好几个小时内仍然很热。
+A|Residents then pointed out a limitation that the students had overlooked. The bicycles travelled along roads, while many people spent their evenings in courtyards.|随后居民指出了一个被学生忽略的局限。自行车走的是公路，许多居民晚上却在院子里活动。
+A|The next phase will therefore combine bicycle measurements with small sensors placed in outdoor spaces chosen by local families.|所以下一阶段会把自行车测量和小型传感器结合起来，传感器的位置由当地家庭在户外选择。
+A|The team hopes the final map will help planners decide where shade would benefit the largest number of people, rather than simply identifying the hottest road.|团队希望最终地图能帮助规划者判断在哪里增设遮阴设施能惠及最多居民，而不仅是找出最热的道路。
+?What weakened the initial comparison?|Uneven bicycle speeds|The proximity of trees to water|A faulty weather forecast|1|树木和靠近河流这两个因素同时出现，难以区分各自的影响。
+?How did the team respond?|They matched streets by distance from the river.|They stopped collecting data at night.|They measured only car parks.|0|第二次设计控制了离河距离和测量时间。
+?What prompted the next phase?|The cost of replacing bicycles|Concern about traffic delays|Residents’ use of courtyards|2|居民指出晚间的活动地点与自行车测量路线不同。
+@考试听力|雅思模拟 · 社区课程咨询
+A|Good afternoon. I'm interested in the evening course on furniture repair. Have you got any places left for beginners?|下午好，我想了解晚上的家具修复课。初学班还有名额吗？
+B|Our Tuesday group is full, but two places have just become available on Thursdays. The first session is on the twelfth of September.|周二班已经满了，不过周四班刚空出两个名额。第一次上课在九月十二日。
+A|That sounds promising. The website mentions a workshop behind the town hall. Is that where I should go?|那挺好。网站上提到市政厅后面有个工坊，我该去那里吗？
+B|That's where we used to meet. We've moved to the old post office on Garden Street. Please use the side entrance next to the bicycle racks.|那是以前上课的地方。我们搬到了花园街的旧邮局，请走自行车架旁的侧门。
+A|And is the fee still ninety pounds for the six weeks?|六周的费用还是九十英镑吗？
+B|Yes, unless you have a library card. Card holders pay seventy-five pounds, including the cost of the materials for the first project.|是的，不过有借书证的话只要七十五英镑，还包括第一个项目的材料费。
+A|I renewed mine last month. Should I bring a piece of furniture to the first class?|我上个月刚续了借书证。第一节课要自己带件家具吗？
+B|Just a photograph of something you'd eventually like to repair. For the first two weeks we'll all be working on identical wooden stools.|带一张你最终想修的家具照片就可以。头两周大家都用同款木凳练习。
+A|I have an old chair with a loose leg. Would that be a suitable project for later in the course?|我有把旧椅子，一条腿松了。之后拿它当项目合适吗？
+B|Certainly. I'll put your name down for Thursday. Please confirm by Friday afternoon, or I'll have to offer your place to the next person.|当然。我先把你的名字登记在周四班。请在周五下午前确认，否则名额就要给下一个人。
+?Where will the course take place?|At the old post office|Behind the town hall|Inside the library|0|旧地址在市政厅后，新址是花园街的旧邮局。
+?What fee applies to the caller?|£90|£75|£60|1|她刚续借书证，适用持证人的优惠价。
+?What should she bring to the first session?|Her chair|A wooden stool|A photograph|2|先带想修复的家具照片，最初两周用统一的木凳练习。
+@考试听力|托福模拟 · 动物为什么会绕路
+A|Last week we discussed the cost of moving between feeding sites. Today I want to complicate the picture by introducing information.|上周我们讨论了动物在觅食地之间移动的代价。今天我想引入信息这个因素，让问题变得更复杂一些。
+A|Imagine a bird leaving its nest for a patch of fruit trees. We might expect it to follow the shortest available route.|想象一只鸟离开巢穴飞向一片果树林。我们或许认为它会走能找到的最短路线。
+A|Yet the bird repeatedly takes a longer path that passes a second patch where the fruit is not quite ripe.|然而，它却反复走一条更长的路，经过另一片果实尚未成熟的林子。
+A|One interpretation is that the bird is avoiding a predator. Another is that it is checking on a future source of food.|一种解释是鸟在躲避捕食者。另一种解释是它在查看未来的食物来源。
+B|But how would you tell which explanation is more likely, if the bird never actually lands at the second patch?|可是，如果鸟根本不在第二片林子落脚，怎么判断哪种解释更合理呢？
+A|An excellent question. One approach would be to compare the route before and after the second patch becomes productive.|问得好。一种办法是比较第二片林子开始结果前后的飞行路线。
+A|If the detour provides useful information, we might see the bird switch feeding sites almost as soon as the new fruit is ready.|如果绕路能提供有用信息，新果子一成熟，我们可能马上就能看到鸟改变觅食地点。
+A|We would also need to record changes in the presence of predators. Otherwise a change in danger could easily be mistaken for a response to food.|我们还需要记录捕食者出现情况的变化，否则就很容易把危险程度的改变误当作对食物的反应。
+A|The broader point is that what looks inefficient on a single trip may save time over the course of a season.|更广泛的启示是，从单次出行看似乎效率不高的行为，放在整个季节里看却可能节约时间。
+A|For next class, think of another situation in which an animal might pay a small cost now to reduce uncertainty later.|下次课前，请再想一个动物现在付出小代价、将来减少不确定性的例子。
+?Why does the lecturer describe a longer route?|To explain nest construction|To question a simple efficiency assumption|To identify a species|1|绕路的例子用来挑战动物总会选择最短路线的简单假设。
+?What observation would support the information explanation?|A rapid switch as fruit ripens|A permanent move away from both patches|A decrease in the size of the nest|0|果实刚成熟就迅速切换觅食地点，说明动物可能一直在获取相关信息。
+?Why should predators also be recorded?|To calculate the weight of the fruit|To locate the nest|To rule out an alternative cause|2|危险程度也能改变路线，必须排除这个替代解释。
+@考试听力|专四模拟 · 博物馆里的声音
+A|When I joined the transport museum, our most popular exhibit was an old red bus. Visitors loved climbing aboard, but they rarely stayed long.|我刚到交通博物馆工作时，最受欢迎的展品是一辆旧红巴士。大家喜欢上车，却很少久留。
+A|One afternoon a retired driver sat in the front seat and began describing his route. Within minutes every seat behind him was occupied.|一天下午，一位退休司机坐到前排，开始讲述从前的行车路线。几分钟后，他身后所有座位都坐满了。
+A|That gave us the idea of collecting voices as well as vehicles. Over the following year we interviewed drivers, mechanics and regular passengers.|这让我们想到，除了车辆还可以收藏声音。随后一年我们采访了司机、机械师和老乘客。
+A|Our first attempt was to play the recordings through a loudspeaker. Unfortunately, the sound travelled into the next gallery and annoyed people there.|最初我们用扬声器播放录音。不巧，声音传进隔壁展厅，打扰了那边的观众。
+A|Headphones solved that problem, but they created another. Families stopped talking to each other as soon as everyone put them on.|耳机解决了这个问题，却又带来了新问题。全家人一戴上耳机就不再相互交流了。
+A|In the end we fitted small speakers inside two pairs of seats. Visitors sitting together could hear a story clearly without disturbing anyone else.|最后，我们在两组双人座椅里装了小扬声器。坐在一起的观众能听清故事，也不会打扰旁人。
+A|What's most rewarding is what happens when the story ends. People turn to one another and begin sharing memories of their own journeys.|最令人欣慰的是故事结束之后的情景。人们转向彼此，开始分享自己的旅途记忆。
+A|Next month we'll invite visitors to leave a short recording of their own, with permission to add it to our growing collection.|下个月，我们将邀请观众留下自己的短录音，征得许可后纳入不断扩充的馆藏。
+?What inspired the voice collection?|A passenger complaint|A broken loudspeaker|A retired driver’s story|2|退休司机的讲述吸引了满车听众，成为新项目的灵感。
+?Why were headphones unsatisfactory?|They discouraged conversation.|They were too heavy.|Sound leaked into another gallery.|0|戴耳机后家人停止了交流，串音是早先扬声器方案的问题。
+?What does the speaker value most?|Selling more tickets|Visitors sharing memories|Buying a new bus|1|发言者最看重的是故事结束后观众彼此讲述自己的回忆。
+@考试听力|专八模拟 · 口述史的空白
+A|When historians record an interview, they often face a temptation to remove the silences. A transcript with neat paragraphs is easier to search and certainly easier to publish.|历史学家记录访谈时，常常很想删去沉默。段落工整的文字稿更方便检索，当然也更容易发表。
+A|Yet a pause can indicate a change in the speaker's relationship to the subject. It may mark a moment of uncertainty, discomfort, or simply an effort to recall a name.|然而，停顿可能意味着讲述者与话题之间的关系发生变化，可能是不确定、不自在，也可能只是努力回想一个名字。
+B|Does that mean a longer pause is always more significant than a short one?|这是否意味着停顿越长就一定越重要？
+A|Quite the opposite. Without context, duration tells us very little. Imagine that the interviewer has just laid a photograph on the table.|恰恰相反。离开语境，持续时间能说明的事情很少。想象一下，采访者刚把一张照片放到桌上。
+A|The speaker may spend thirty seconds examining faces without experiencing any difficulty at all. A much shorter hesitation before correcting a date might be more revealing.|讲述者可能会花三十秒端详那些面孔，整个过程毫无困难。相比之下，更正日期前短得多的迟疑也许更能说明问题。
+B|How would you preserve that distinction for a researcher who was not present at the original interview?|面对一位当时不在现场的研究人员，你会如何保留这种区别？
+A|We keep the audio alongside the transcript and add a separate set of notes describing observable events, such as the arrival of the photograph.|我们把音频与文字稿一起保存，再附一份独立笔记，描述能直接观察到的事件，比如照片何时出现。
+A|We resist writing that the speaker felt ashamed or confused unless that interpretation is supported by something the speaker actually said.|除非讲述者亲口说过能支持这种解释的话，否则我们避免写对方感到羞愧或困惑。
+A|This separation allows future readers to propose different interpretations without losing access to the evidence on which our own judgement was based.|这种分离让未来的读者既能提出不同解释，又能接触到我们当初作出判断所依据的证据。
+A|It also reminds us that editing an interview is an intellectual decision, even when the editor believes the task is purely technical.|这也提醒我们，即使编辑者认为自己只是在做技术工作，剪辑访谈仍然涉及学术判断。
+?What temptation does the speaker identify?|Adding invented names|Removing pauses for convenience|Publishing audio without a transcript|1|开头指出整齐的文字稿易检索、易出版，使人倾向于删去沉默。
+?What is the function of the photograph example?|To demonstrate the importance of context|To recommend a camera|To establish the date of the interview|0|长时间端详照片不一定意味着心理上的犹豫，需结合现场信息。
+?What practice is advocated?|Ranking pauses by length|Recording only the interviewer|Separating observation from interpretation|2|记录可观察事件，把对情绪的推断和原始证据分开。
+@故事|寄往昨天的明信片
+A|On the last morning of August, Mira found a postcard under the blue door of her grandfather's old shop.|八月的最后一个早晨，米拉在外公旧店的蓝门下面发现了一张明信片。
+A|On the front was a picture of the harbour in winter. On the back, in her own handwriting, were five words. Please keep the blue door.|正面画着冬天的港口。背面是她自己的字迹，只有一句话。请留下那扇蓝门。
+A|Mira was certain she had never written the card. She was even more certain that nobody knew about her plan to replace the door that afternoon.|米拉确信自己没写过这张卡片。她更确信，没人知道她打算当天下午把门换掉。
+A|The wood was cracked, the paint came off on rainy days, and every time the wind blew, the little brass bell rang by itself.|木头已经开裂，下雨天还会掉漆。每逢起风，那只小铜铃就会自己响起来。
+A|She turned the card over again. The postmark was twenty years old, and a tiny drawing of a fish sat in one corner.|她又把明信片翻过来。邮戳已经有二十年了，角落里画着一条小鱼。
+A|When she was eight, she used to draw that fish on everything from her school books to the paper bags in the shop.|八岁那年，她什么地方都要画上那条鱼，从课本一直画到店里的纸袋上。
+A|She called the retired postman who lived across the road. He listened carefully and then asked whether she had looked behind the bell.|她给住在马路对面的退休邮递员打了电话。他仔细听完，问她有没有看过铜铃后面。
+A|Behind it she found a thin envelope, a rusty key and a photograph of herself standing beside her grandfather with a paintbrush in her hand.|铜铃后面有一个薄信封、一把生锈的钥匙，还有一张她手拿油漆刷站在外公身边的照片。
+A|The key opened a drawer below the counter. Inside were dozens of postcards, all addressed to the shop and all written by children.|钥匙打开了柜台下的抽屉。里面有几十张明信片，全都寄给这家店，也全都出自孩子们的手。
+A|Every summer, her grandfather had invited young visitors to write a message to the person they hoped to become.|每年夏天，外公都会邀请来店里的小客人，给他们希望成为的那个人写一句话。
+A|The postman had promised to deliver the cards whenever those children came back to town. Mira had only returned the night before.|邮递员答应过，只要孩子们回到小镇，就把这些卡片送到。米拉正是前一晚才回来。
+A|At three o'clock the carpenter arrived with a new door on his truck. Mira showed him the photograph and asked if he could repair the old one instead.|三点，木匠开着装有新门的货车来了。米拉把照片给他看，问他能不能改为修一修旧门。
+A|They worked until dark. Just before closing, a small boy came in to ask what the shop sold.|两个人一直忙到天黑。临关门时，一个小男孩走进来，问店里卖什么。
+A|Mira gave him a postcard and a pencil. She had decided to start with something that would take twenty years to deliver.|米拉递给他一张明信片和一支铅笔。她决定先从一件要花二十年才能送到的东西做起。
+@故事|听得见星星的修理铺
+A|In a narrow street behind the railway station, a man named Jo repaired clocks, radios and occasionally things that nobody could name.|火车站后面有条窄街，一个名叫乔的人在那里修钟、修收音机，偶尔也修些没人叫得出名字的东西。
+A|One wet Tuesday, a girl brought him a wooden box with a silver handle and a small round window in the lid.|一个下雨的星期二，女孩给他送来一只木盒。盒子有银色把手，盖子上开着一扇小圆窗。
+B|My grandmother said this could hear the stars. It hasn't made a sound since we moved into our new flat.|外婆说它能听见星星。可自从我们搬进新公寓，它就再也没响过。
+A|Jo opened the box. Inside were a thin sheet of metal, a spring, and a row of tiny glass tubes. There was no battery or wire.|乔打开木盒。里面有一片薄金属、一根弹簧和一排细小的玻璃管，既没有电池，也没有电线。
+A|He turned the handle. Nothing happened. He carried it to the window and held it up to the light. Still nothing.|他转动把手，没动静。他又把盒子拿到窗前举起来对着光，还是没动静。
+A|The girl explained that her grandmother had always placed it on the balcony just before the first stars appeared.|女孩解释说，外婆总是在第一颗星星出现之前，把它放到阳台上。
+A|That evening Jo took the box to the roof of his shop. A train rattled past, and for a second he heard a note as clear as a drop of rain.|傍晚，乔把木盒带到了店铺屋顶。火车轰隆隆驶过，他忽然听到一个像雨滴一样清亮的音符。
+A|He waited for the next train, but this time the box remained silent. Then a breeze lifted the corner of his newspaper.|他等来下一趟火车，这回盒子却静悄悄的。接着，一阵微风掀起了报纸的一角。
+A|The glass tubes began to sing. Jo laughed so loudly that a pigeon flew off the chimney in alarm.|玻璃管唱起歌来。乔笑得那么大声，把烟囱上的鸽子都吓飞了。
+A|The following day he visited the girl's new flat. Tall buildings sheltered the balcony from almost every direction.|第二天，他去了女孩的新家。四周的高楼几乎挡住了所有吹向阳台的风。
+A|Together they tried six different places before they found a little current of air above the kitchen window.|他们一连试了六个地方，才在厨房窗户上方找到了一股细细的气流。
+B|So it was listening to the wind all along. Do you think my grandmother knew?|原来它听的一直是风声。你觉得外婆知道吗？
+A|Jo looked at the small round window in the lid. Through it he could see a single bright point in the evening sky.|乔看向盖子上的小圆窗。透过它，他看见傍晚的天空里有一点亮光。
+A|He told her that sometimes it took a very clever person to persuade a child to stand still long enough to see the first star.|他告诉女孩，有时候得是个特别聪明的人，才能让孩子安静地站上那么久，等到第一颗星星出现。
+@故事|最后一班渡船
+A|Every night at ten, the last ferry left the island with a handful of passengers and a basket of bread for the morning market.|每天夜里十点，最后一班渡船载着零星几个乘客和一篮要送去早市的面包离开小岛。
+A|One evening, just as Captain Lin was pulling in the rope, a young man came running down the pier with a violin case.|一天晚上，林船长正要收绳，一个年轻人提着小提琴盒沿码头跑来。
+B|Please wait! I've left something important on the other side, and I need to get it back before tomorrow.|请等等！我有件要紧东西落在了对岸，明天之前必须拿回来。
+A|The captain helped him aboard. The young man sat by the window, opened the case and stared at the empty space inside.|船长扶他上了船。年轻人坐到窗边，打开琴盒，盯着里面空荡荡的位置。
+A|The other passengers began to offer advice. Someone suggested calling the police. Someone else knew a shop that rented instruments.|其他乘客开始出主意。有人建议报警，还有人知道一家可以租乐器的店。
+A|The young man thanked them and explained that he knew exactly where the violin was. His younger sister had it.|年轻人道了谢，说自己很清楚琴在哪里。琴在妹妹手里。
+B|I promised she could borrow it until the end of the month. I forgot that tomorrow is the first day of her school concert.|我答应过让她借到月底。我忘了明天是她学校音乐会的第一天。
+A|The captain asked whether he planned to take it away just before she went on stage.|船长问他，是不是打算在妹妹上台前把琴拿走。
+B|No. I need the letter under the lining of the case. Or at least I thought it was under the lining.|不是。我需要的是琴盒衬里下面那封信。至少我原来以为它就放在衬里下面。
+A|It was a letter their mother had written before the young man's first concert, when he had been too frightened to play even a single note.|那是他第一次参加音乐会前，母亲写给他的一封信。当时他吓得连一个音都拉不出来。
+A|He had wanted his sister to read it before her own performance. Now he feared the letter had slipped out when she took the instrument.|他想让妹妹在演出前也读一读。现在他担心妹妹拿琴的时候，信从盒子里滑了出去。
+A|An elderly passenger leaned forward and pointed at the narrow pocket where musicians usually kept a spare string.|一位年长的乘客探过身，指了指乐手们平常放备用琴弦的狭长口袋。
+A|Inside was the letter, folded around a new one. On the outside, in a child's careful handwriting, were the words, For my brother, when he gets nervous again.|信就在里面，还包着一封新信。外面是孩子一笔一画写下的字，给哥哥，等他下次紧张的时候看。
+A|For the rest of the crossing the young man sat quietly, reading both letters by the light above his seat.|余下的航程里，年轻人安静地坐着，借着座位上方的灯光，读了一遍又一遍。
+@故事|十七号座位的地图
+A|After the evening rush, the cleaner on the mountain train found a map tucked into the pocket of seat seventeen.|晚高峰过后，山间列车的保洁员在十七号座位的口袋里发现了一张地图。
+A|There were no roads on it, only a winding green line, seven tiny houses and a collection of unusual instructions.|地图上没有路，只有一条弯曲的绿线、七座小房子和一连串奇特的指示。
+A|The first instruction said to look for a waterfall that appeared to flow uphill. The second mentioned a dog that slept on a roof.|第一条指示说要寻找一道仿佛向山上流的瀑布。第二条提到一条睡在屋顶上的狗。
+A|The cleaner had travelled the route for eleven years. She knew every station, but neither of those things sounded familiar.|保洁员在这条线上工作了十一年。每一站她都熟悉，却从没听说过这两样东西。
+A|On her day off she bought a ticket, sat in seat seventeen and unfolded the map just as the train left the city.|休息日，她买了一张票，坐到十七号座位上。火车刚驶出城市，她就展开了地图。
+A|At the first bend she saw the waterfall reflected in a glass building. For a moment the water really did seem to climb the hill.|在第一个弯道，她看见瀑布倒映在一栋玻璃大楼上。一时间，水仿佛真的在往山上爬。
+A|Ten minutes later, the train passed a workshop with an enormous painted dog lying across its metal roof.|十分钟后，列车驶过一间工坊。一条画上去的大狗趴在金属屋顶上。
+A|She found all seven houses. Beside the last one, an arrow pointed towards a window with a yellow curtain.|她找到了全部七座小房子。最后一座旁边，有个箭头指着一扇挂黄色窗帘的窗户。
+A|A small hand appeared behind the glass and waved. Without thinking, the cleaner waved back.|一只小手出现在玻璃后面，朝她挥了挥。保洁员不假思索地挥手回应。
+A|At the bottom of the map she finally noticed a line written in pencil. If you enjoyed the journey, please leave this for the next person.|这时她才注意到地图底部有一行铅笔字。如果你喜欢这趟旅程，请把地图留给下一位乘客。
+A|She drew one more picture before returning it to the pocket. It was a tiny silver moon that appeared in the window of the final tunnel.|她把地图放回口袋前，又添了一幅小画。那是经过最后一条隧道时出现在车窗里的一弯银月。
+A|By the end of the year the map had been unfolded so many times that its edges were soft as cloth, and there were hardly any blank spaces left.|到了年底，地图已经被展开了无数次，边缘柔软得像布一样，上面也几乎没有空白了。

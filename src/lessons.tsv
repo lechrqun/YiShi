@@ -1,0 +1,99 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 YiShi contributors
+# Original practice materials. Type, set, prompt, translation, word or answer, meaning, usage, optional distractors.
+D	改签车票	Could I switch to an earlier train?	我能改乘早一点的车吗？	switch to	改换成，转到	switch to 后接名词。用 Could I 开头礼貌询问能否改签。
+D	改签车票	The next one leaves at a quarter past nine.	下一班九点一刻发车。	a quarter past	……点一刻	past 表示过了整点几分。九点差一刻则是 a quarter to nine。
+D	改签车票	Is there an extra charge for the change?	改签要另外收费吗？	extra charge	额外费用	an extra charge for 后面补充收费的项目。
+D	改签车票	No, just show this ticket at the gate.	不用，到检票口出示这张票就好。	show	出示，给……看	show someone something 和 show something to someone 都可表示给某人看某物。
+D	咖啡小店	What would you recommend on a hot day?	天热的时候你推荐喝什么？	recommend	推荐，建议	recommend 后可直接接饮品，也可说 recommend trying something。
+D	咖啡小店	Our iced tea is popular with cyclists.	来骑车的人都很喜欢我们的冰茶。	popular with	受……欢迎	be popular with 后接人或群体。
+D	咖啡小店	Could I have it without sugar, please?	能麻烦你做成无糖的吗？	without	没有，不加	without 后接名词或动名词。换成 without ice 就是去冰。
+D	咖啡小店	Of course. Is that for here or to go?	当然。您在这儿喝还是带走？	to go	外带	美式英语中，点单时可把 to go 放在饮品名后。
+D	问路与换乘	Excuse me, how do I get to the art museum?	打扰一下，去美术馆怎么走？	get to	到达	How do I get to 后接目的地。home 作副词时不加 to。
+D	问路与换乘	Take this bus and get off at the third stop.	坐这辆公交车，第三站下车。	get off	下车	公交、火车用 get off，小汽车一般用 get out of。
+D	问路与换乘	Do I need to change buses?	我需要换乘吗？	change buses	换乘公交车	change trains 和 change planes 也用复数，表示从一班换到另一班。
+D	问路与换乘	No, the museum is right across from the stop.	不用，美术馆就在车站正对面。	across from	在……对面	right 放在方位表达前，加强“就在”的语气。
+D	校园借书	I'd like to borrow this book for my essay.	我想借这本书写论文。	borrow	借入	borrow something from someone 表示从某人处借来，lend 表示借出。
+D	校园借书	Sure. It's due back next Friday.	好的，下周五之前要还。	due back	应归还的，到期应回来的	be due back 后可直接接 next Friday 这类时间。
+D	校园借书	Can I renew it online if I need more time?	如果时间不够，可以在线续借吗？	renew	续借，续期	if 引导条件从句，这里用一般现在时 need。
+D	校园借书	Yes, unless someone else has reserved it.	可以，除非有别人已经预约了。	unless	除非	unless 表示唯一的例外条件，通常可改写成 if ... not。
+D	线上会议	Your voice keeps cutting out.	你的声音老是断断续续。	cutting out	声音中断	keep doing 表示动作反复发生。cut out 在这里指声音突然消失。
+D	线上会议	Let me plug in my headset.	我先插上耳机。	plug in	接通，插上	代词作宾语时放在中间，如 plug it in。
+D	线上会议	That's much better. Could you go over the figures again?	好多了。你能再讲一遍那些数字吗？	go over	复习，仔细讲解	go over the figures 常指重新查看或说明数据。
+D	线上会议	Sure. Sales rose by ten percent in May.	好的。五月份销售额增长了百分之十。	rose by	增长了	by 引出变化幅度，to 引出变化后的数值。rose 是 rise 的过去式。
+D	酒店入住	I have a reservation under the name Chen.	我用陈这个姓订了房。	reservation	预订	用 under the name 加姓名说明预订人。
+D	酒店入住	Welcome. Would you prefer a room on a higher floor?	欢迎入住。您更喜欢高层的房间吗？	prefer	更喜欢	Would you prefer 用于询问偏好，比直接问 What do you want 更委婉。
+D	酒店入住	Yes, if possible. What time is breakfast served?	可以的话好呀。早餐几点供应？	if possible	如果可以的话	if possible 是 if it is possible 的省略，用于缓和请求。
+D	酒店入住	From seven to ten in the dining room downstairs.	七点到十点，在楼下餐厅。	from seven to ten	从七点到十点	from ... to ... 可连接两个时间点，表示一段时长。
+D	约朋友见面	Are you free to catch a movie this Saturday?	这周六有空一起看场电影吗？	catch a movie	去看电影	be free to do 表示有空做某事。catch a movie 偏口语。
+D	约朋友见面	I'm afraid I have to work until six.	恐怕我得上班到六点。	I'm afraid	恐怕，很遗憾	用 I'm afraid 引出不太方便的消息，后面的 that 可以省略。
+D	约朋友见面	How about meeting at the cinema at seven?	七点在电影院见怎么样？	how about	……怎么样	How about 后面接名词或动名词，用来提出建议。
+D	约朋友见面	Sounds good. I'll book the tickets in advance.	好呀。我会提前订票。	in advance	提前	可放在动词短语后，说明在预定时间之前完成。
+D	面试开场	What drew you to this position?	这个职位的什么地方吸引了你？	drew	吸引，draw 的过去式	What drew you to ... 用于询问产生兴趣的原因。
+D	面试开场	I'm keen to work with a small design team.	我很想和一支小型设计团队合作。	keen to	热切想要	be keen to do 和 be keen on doing 都能表达浓厚兴趣。
+D	面试开场	Can you give me an example of a project you enjoyed?	能举一个你喜欢做的项目吗？	an example of	一个……的例子	a project you enjoyed 省略了作宾语的关系代词 that。
+D	面试开场	I helped turn an empty shop into a reading room.	我参与把一家空置的店铺改成了阅览室。	turn	使变成	turn A into B 表示把 A 改造成 B。help 后可省略不定式的 to。
+D	餐厅点单	Does this soup contain any dairy products?	这道汤里有乳制品吗？	contain	含有	contain 后直接接所含物质。dairy products 指乳制品。
+D	餐厅点单	It does, but we also have a tomato soup made with olive oil.	有的。我们还有一款用橄榄油做的番茄汤。	made with	用……制成	过去分词短语放在 soup 后说明配料，相当于 that is made with。
+D	餐厅点单	That sounds great. Could I have a small bowl?	听起来不错。可以来一小碗吗？	a small bowl	一小碗	要说具体食物，可以在 bowl 后补上 of 和食物名。
+D	餐厅点单	Certainly. I'll bring some bread on the side.	当然。我会另外配一些面包。	on the side	另放在一边，另配	餐厅里可以用 dressing on the side 要求酱汁分开放。
+D	快递查询	I'm calling about a package that hasn't arrived.	我想问一下有个包裹还没送到。	I'm calling about	我来电是想询问	about 后面接来电事由。hasn't arrived 表示截至现在尚未到达。
+D	快递查询	Do you happen to have the tracking number?	请问您手边有快递单号吗？	happen to	碰巧	happen to have 用于委婉询问对方手头有没有某样东西。
+D	快递查询	Yes, I'll read it out slowly.	有的，我慢慢念给你听。	read it out	把它念出来	read out 是可分短语动词，代词 it 放在两部分之间。
+D	快递查询	Thanks. It should arrive by tomorrow afternoon.	谢谢，预计最晚明天下午送到。	by tomorrow afternoon	最晚到明天下午	by 加时间表示截止点，until 强调动作持续到某一时刻。
+Q	高考	By the time I reached the bus stop, the last bus ___ already left.	我到车站时，末班车已经开走了。	had	已，过去完成时助动词	开走早于过去的“到达”，用 had 加过去分词。句中的 already 位于二者之间。	has	will have
+Q	高考	The girl ___ bike was missing walked home with me.	那个丢了自行车的女孩和我一起走回了家。	whose	……的	定语从句中 bike 前少一个表示所属关系的词，whose 同时连接先行词 girl。	whom	which
+Q	高考	We look forward to ___ you at the science fair.	我们盼着在科技展上见到你。	seeing	见到	look forward to 的 to 是介词，后面接名词或动名词。	see	be seen
+Q	高考	It was raining so heavily ___ the football match had to stop.	雨下得太大，足球比赛不得不中止。	that	以至于	so 加形容词或副词，再用 that 引出结果。	what	as
+Q	高考	___ more about the village, I interviewed three local farmers.	为了进一步了解村子，我采访了三位当地农民。	To learn	为了了解	句首用动词不定式表示目的，动作的执行者是主句的 I。	Learned	Learn
+Q	高考	Neither my cousins nor my brother ___ able to come yesterday.	昨天我的表亲和弟弟都没能来。	was	是，过去式	neither ... nor ... 连接主语时，谓语通常与较近的 my brother 保持一致。yesterday 提示过去时。	were	is
+Q	高考	This is the first time I ___ a tree on my own.	这是我第一次独自种树。	have planted	已经种植	This is the first time 后的从句常用现在完成时，表示截至现在的经历。	plant	am planting
+Q	高考	Our teacher asked us to ___ a plan for the class trip.	老师让我们为班级出游拟一份计划。	draw up	起草，拟订	draw up a plan 是常见搭配。turn down 表示拒绝或调低，wear out 表示用坏。	turn down	wear out
+Q	四级	The library is within walking ___ of the station.	从车站步行就能到图书馆。	distance	距离	within walking distance of 表示离某处很近，步行可达。	length	height
+Q	四级	You can ___ a seat online before the lecture starts.	讲座开始前可以在线预约座位。	reserve	预订	reserve a seat 表示提前留座。preserve 常指保护，observe 常指观察。	preserve	observe
+Q	四级	Please attach a copy of your ID ___ the application form.	请将身份证件复印件附在申请表上。	to	附到……上	attach A to B 表示把 A 附在 B 上，邮件附件也适用。	for	with
+Q	四级	My roommate suggested ___ a study group for the final exam.	室友建议组建学习小组准备期末考试。	forming	组建	suggest 后面可以接动名词，也可以接 that 从句。	to form	form
+Q	四级	___ the heavy traffic, we arrived on time.	尽管交通拥堵，我们还是准时到了。	Despite	尽管	despite 后面接名词短语。although 和 even though 后面需要完整从句。	Although	Even though
+Q	四级	The workshop will help students ___ confidence in public speaking.	这次工作坊会帮助学生建立公开演讲的信心。	gain	获得，增加	gain confidence in 后面可接名词或动名词，表示对某方面更有信心。	borrow	collect
+Q	四级	If I ___ you, I would ask the tutor for advice.	如果我是你，我会向导师请教。	were	要是……是	与现在事实相反的假设，正式表达用 If I were you，主句用 would 加动词原形。	am	will be
+Q	四级	Many students take part-time jobs to ___ their living expenses.	许多学生做兼职来支付生活费。	cover	足以支付	cover the cost 或 cover expenses 指钱足以支付相关开销。	carry	contain
+Q	六级	The new timetable is intended to ___ pressure on the subway during rush hour.	新时刻表旨在缓解高峰时段的地铁压力。	alleviate	缓解	alleviate 常与 pressure、pain、poverty 等搭配，指减轻不利状况。	allocate	accumulate
+Q	六级	Only after the data were checked ___ the team publish its findings.	直到数据核实后，团队才公布研究结果。	did	助动词，用于倒装	Only 加状语置于句首，主句部分倒装。后面的 publish 是动词原形。	had	was
+Q	六级	The report draws a clear ___ between income and wealth.	报告明确区分了收入和财富。	distinction	区别，差别	draw a distinction between A and B 是区分两个概念的常用表达。	distribution	distraction
+Q	六级	We would have missed the deadline ___ for your timely reminder.	要不是你及时提醒，我们就错过截止日期了。	had it not been	要不是	这是 if it had not been for 的倒装形式，与过去事实相反。	if it were	has it not been
+Q	六级	The results are consistent ___ those of an earlier survey.	结果与一项较早的调查一致。	with	与……一致	be consistent with 表示相符，those 指代复数名词 results。	to	by
+Q	六级	Some employees are reluctant ___ a new system without training.	一些员工不愿意未经培训就使用新系统。	to adopt	采用	be reluctant to do 表示不太愿意做某事。adopt 表示采纳或采用。	adopting	adopt
+Q	六级	The scholarship is awarded on the ___ of academic merit.	这项奖学金按学业表现颁发。	basis	依据，基础	on the basis of 引出判断或决定的依据。	base	bottom
+Q	六级	Start-ups often struggle to ___ skilled workers against competition from larger firms.	初创公司面对大企业的竞争，往往难以留住技术人才。	retain	留住，保留	retain employees 强调留住已有员工。retrieve 常指找回物品或检索信息。	retrieve	resume
+Q	专四	It is essential that every participant ___ a consent form.	每位参与者都必须签署同意书。	sign	签署	在表示必要的 that 从句中可用动词原形，也可用 should 加原形。	signing	has signed
+Q	专四	Not until the lights came on ___ the missing painting.	直到灯亮起来，我们才注意到画不见了。	did we notice	我们才注意到	Not until 引出的时间状语放在句首，主句要部分倒装。	we noticed	we did notice
+Q	专四	The director objected to ___ the deadline again.	主管反对再次延后截止日期。	extending	延长	object to 的 to 是介词，所以后面用动名词。	extend	extended
+Q	专四	I would rather you ___ the matter confidential for now.	我希望你暂时对这件事保密。	kept	保持，使处于	would rather 后接另一个主语时，可用过去式表达现在或将来的愿望。	will keep	keeping
+Q	专四	Hardly had we sat down ___ the fire alarm rang.	我们刚坐下，火警就响了。	when	刚……就……	hardly ... when ... 对应 no sooner ... than ...。否定副词置于句首时要倒装。	than	while
+Q	专四	The two witnesses gave ___ accounts of the same event.	两位目击者对同一事件的叙述相互矛盾。	conflicting	相互矛盾的	conflicting accounts 表示各说法不能同时成立，常用于报道。	conflictedly	conflict
+Q	专四	Were I in charge, I ___ the proposal before rejecting it.	如果由我负责，我会先研究一下这项提议，再决定是否拒绝。	would examine	会研究	Were I in charge 相当于 If I were in charge，主句用 would 加原形。	examined	had examined
+Q	专四	Each of the candidates ___ asked the same question yesterday.	昨天每位候选人都被问了同一个问题。	was	被，构成被动语态	主语中心词 Each 是单数，yesterday 要求使用一般过去时。	were	has been
+Q	专八	Her careful use of the word “may” was meant to ___ the claim, not to retract it.	她谨慎地使用“可能”一词，是为了限定论断的范围，并非撤回论断。	qualify	限定，修饰	qualify a claim 指加上条件或保留意见，让论断更准确。	quantify	quarantine
+Q	专八	The judge dismissed the argument as ___ because it assumed the very point it set out to prove.	法官认定这番论证预设了待证结论，构成循环论证，因而不予采纳。	circular	循环论证的	circular reasoning 指用有待证明的结论本身充当前提。	circumspect	circumstantial
+Q	专八	Far from being spontaneous, the apparent outburst was carefully ___.	这场看似突发的情绪爆发，其实经过了精心策划。	orchestrated	精心策划的	far from 后面接名词或动名词，表示“远非”。orchestrate 也可指周密安排一连串行动。	ostracized	oscillated
+Q	专八	The new archive casts doubt ___ the authenticity of the letters.	新发现的档案使人对这些信件的真实性产生怀疑。	on	对……提出质疑	cast doubt on 引出存疑的主张、证据或结论。authenticity 表示真实性。	into	from
+Q	专八	So subtle ___ the irony that many readers missed it entirely.	这种反讽十分含蓄，许多读者完全没有察觉。	was	是，用于倒装	so 加形容词置于句首表强调时，系动词移到主语之前。主语 irony 为单数。	were	did
+Q	专八	The editor removed a paragraph that was merely ___ to the central argument.	编辑删掉了一段与核心论点只有间接关联的文字。	tangential	关系不大的，旁涉的	be tangential to 表示与中心问题仅有边缘联系。	tangible	tentative
+Q	专八	The witness gave an ___ answer that could be interpreted in two opposite ways.	证人的回答含糊不清，可以作出两种截然相反的解读。	equivocal	模棱两可的	equivocal 形容话语或证据有歧义。unequivocal 则表示明确无误。	equitable	equivalent
+Q	专八	Her refusal to endorse the plan was ___ as a sign of disloyalty.	她拒绝支持这项计划，被解读为不忠的迹象。	construed	被理解为	construe A as B 表示把 A 解释为 B，常用被动形式。	constructed	constrained
+Q	托福	As water evaporates, dissolved minerals are left ___ on the lake bed.	随着水分蒸发，溶解的矿物质留在湖床上。	behind	留在原地	leave something behind 的被动形式是 be left behind。As 引出同步变化。	overhead	apart
+Q	托福	Scientists use tree rings to ___ past changes in rainfall.	科学家使用树木年轮来重建过去的降雨变化。	reconstruct	重建，复原	reconstruct 在研究语境中表示根据现有证据还原过去的情况。	reinforce	relocate
+Q	托福	The professor mentioned two species to ___ how camouflage works.	教授提到两个物种来说明伪装如何起作用。	illustrate	举例说明	to illustrate 引出举例的目的，how camouflage works 使用陈述语序。	eliminate	imitate
+Q	托福	Unlike surface currents, deep ocean currents are driven largely ___ differences in density.	与表层洋流不同，深层洋流主要由密度差异驱动。	by	由……所驱动	be driven by 表示主要原因或驱动力。unlike 引出比较对象。	as	to
+Q	托福	The lecture challenges the reading by offering an alternative ___ for the decline.	讲座为这一衰退提出了另一种解释，从而质疑阅读材料的观点。	explanation	解释	an alternative explanation for 用于引出另一种可能原因，适合概括观点分歧。	explanatory	explaining
+Q	托福	Could you tell me ___ the lab closes on Fridays?	请问实验室周五几点关门？	what time	几点	间接问句用陈述语序。what time 后面直接接主语 the lab。	what time does	when does
+Q	托福	If the sample is too small, the findings may not ___ to the population as a whole.	如果样本过小，研究结果可能无法推广到整个群体。	generalize	适用于更广范围	generalize to 表示结论能够推广到另一群体或情境。may 后用动词原形。	summarize	generate
+Q	托福	The two layers formed at different times, as ___ by the fossils they contain.	两层岩层形成于不同的时期，其中所含的化石也印证了这一点。	evidenced	得到印证	as evidenced by 指出支持前述判断的证据，可以用于学术写作。	evidencing	evident
+Q	雅思	The proportion of residents cycling to work increased ___ twelve percent to eighteen percent.	骑车上班的居民比例从百分之十二升至百分之十八。	from	从……起	from A to B 交代起止值。这里上升了六个百分点，可以写 by six percentage points。	by	at
+Q	雅思	One thing I particularly enjoy ___ my hometown is its quiet riverside path.	我特别喜欢家乡的一点是那条安静的河边小路。	about	关于，谈到	One thing I enjoy about ... is ... 适合口语中先点明喜好，再补充具体细节。	onto	along
+Q	雅思	I'd say the benefits of a shorter commute ___ the drawbacks.	我认为缩短通勤时间利大于弊。	outweigh	比……更重要，超过	A outweighs B 表示权衡后 A 的分量更大。此处 benefits 为复数。	outgrow	outlive
+Q	雅思	Public transport should be affordable, ___ of where people live.	无论人们住在哪里，公共交通的价格都应让人负担得起。	regardless	不管，无论	regardless of 后面可以接名词，也可以接 where 引导的从句。	despite	although
+Q	雅思	There was a ___ decline in sales over the following six months.	在接下来的六个月中，销量稳步下降。	steady	稳定的，持续的	名词 decline 前用形容词 steady。换成动词时可写 sales declined steadily。	steadily	steadiness
+Q	雅思	If I had the chance to live abroad, I ___ a city by the sea.	如果有机会去国外生活，我会选一座海滨城市。	would choose	会选择	用 If I had ... I would ... 回答假设性问题，再接 because 解释原因。	will have chosen	have chosen
+Q	雅思	More green spaces could encourage residents ___ time outdoors.	更多绿地可能会鼓励居民到户外活动。	to spend	花费，度过	encourage someone to do 表示鼓励某人做某事。spend time outdoors 指在户外活动。	spending	spend
+Q	雅思	The two cities had similar populations, ___ their transport networks differed greatly.	两个城市人口规模相近，交通网络却大不相同。	whereas	然而，与之相对	whereas 连接两个完整分句，对比两者在某一方面的差异。	despite	in spite of

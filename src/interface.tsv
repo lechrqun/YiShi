@@ -1,0 +1,70 @@
+en	zh	ja	ko	fr	de	es	it	pt	ru	uk	nl	tr	pl
+File	文件	ファイル	파일	Fichier	Datei	Archivo	File	Arquivo	Файл	Файл	Bestand	Dosya	Plik
+Edit	编辑	編集	편집	Édition	Bearbeiten	Editar	Modifica	Editar	Правка	Редагування	Bewerken	Düzen	Edycja
+View	视图	表示	보기	Affichage	Ansicht	Ver	Visualizza	Exibir	Вид	Вигляд	Beeld	Görünüm	Widok
+Tools	工具	ツール	도구	Outils	Werkzeuge	Herramientas	Strumenti	Ferramentas	Инструменты	Інструменти	Extra	Araçlar	Narzędzia
+Window	窗口	ウィンドウ	창	Fenêtre	Fenster	Ventana	Finestra	Janela	Окно	Вікно	Venster	Pencere	Okno
+Help	帮助	ヘルプ	도움말	Aide	Hilfe	Ayuda	Aiuto	Ajuda	Справка	Довідка	Help	Yardım	Pomoc
+Settings	设置	設定	설정	Paramètres	Einstellungen	Configuración	Impostazioni	Configurações	Настройки	Налаштування	Instellingen	Ayarlar	Ustawienia
+Preferences	偏好设置	環境設定	환경 설정	Préférences	Einstellungen	Preferencias	Preferenze	Preferências	Параметры	Параметри	Voorkeuren	Tercihler	Preferencje
+Options	选项	オプション	옵션	Options	Optionen	Opciones	Opzioni	Opções	Параметры	Параметри	Opties	Seçenekler	Opcje
+Home	主页	ホーム	홈	Accueil	Startseite	Inicio	Home	Início	Главная	Головна	Startpagina	Ana sayfa	Strona główna
+Menu	菜单	メニュー	메뉴	Menu	Menü	Menú	Menu	Menu	Меню	Меню	Menu	Menü	Menu
+Language	语言	言語	언어	Langue	Sprache	Idioma	Lingua	Idioma	Язык	Мова	Taal	Dil	Język
+Search	搜索	検索	검색	Rechercher	Suchen	Buscar	Cerca	Pesquisar	Поиск	Пошук	Zoeken	Ara	Szukaj
+New	新建	新規	새로 만들기	Nouveau	Neu	Nuevo	Nuovo	Novo	Создать	Створити	Nieuw	Yeni	Nowy
+Open	打开	開く	열기	Ouvrir	Öffnen	Abrir	Apri	Abrir	Открыть	Відкрити	Openen	Aç	Otwórz
+Save	保存	保存	저장	Enregistrer	Speichern	Guardar	Salva	Salvar	Сохранить	Зберегти	Opslaan	Kaydet	Zapisz
+Save as	另存为	名前を付けて保存	다른 이름으로 저장	Enregistrer sous	Speichern unter	Guardar como	Salva con nome	Salvar como	Сохранить как	Зберегти як	Opslaan als	Farklı kaydet	Zapisz jako
+Save changes	保存更改	変更を保存	변경 사항 저장	Enregistrer les modifications	Änderungen speichern	Guardar cambios	Salva modifiche	Salvar alterações	Сохранить изменения	Зберегти зміни	Wijzigingen opslaan	Değişiklikleri kaydet	Zapisz zmiany
+Close	关闭	閉じる	닫기	Fermer	Schließen	Cerrar	Chiudi	Fechar	Закрыть	Закрити	Sluiten	Kapat	Zamknij
+Exit	退出	終了	종료	Quitter	Beenden	Salir	Esci	Sair	Выход	Вийти	Afsluiten	Çıkış	Wyjście
+Cancel	取消	キャンセル	취소	Annuler	Abbrechen	Cancelar	Annulla	Cancelar	Отмена	Скасувати	Annuleren	İptal	Anuluj
+Apply	应用	適用	적용	Appliquer	Übernehmen	Aplicar	Applica	Aplicar	Применить	Застосувати	Toepassen	Uygula	Zastosuj
+Confirm	确认	確認	확인	Confirmer	Bestätigen	Confirmar	Conferma	Confirmar	Подтвердить	Підтвердити	Bevestigen	Onayla	Potwierdź
+OK	确定	OK	확인	OK	OK	Aceptar	OK	OK	ОК	ОК	OK	Tamam	OK
+Yes	是	はい	예	Oui	Ja	Sí	Sì	Sim	Да	Так	Ja	Evet	Tak
+No	否	いいえ	아니요	Non	Nein	No	No	Não	Нет	Ні	Nee	Hayır	Nie
+Back	返回	戻る	뒤로	Retour	Zurück	Atrás	Indietro	Voltar	Назад	Назад	Terug	Geri	Wstecz
+Next	下一步	次へ	다음	Suivant	Weiter	Siguiente	Avanti	Avançar	Далее	Далі	Volgende	İleri	Dalej
+Continue	继续	続ける	계속	Continuer	Fortfahren	Continuar	Continua	Continuar	Продолжить	Продовжити	Doorgaan	Devam et	Kontynuuj
+Delete	删除	削除	삭제	Supprimer	Löschen	Eliminar	Elimina	Excluir	Удалить	Видалити	Verwijderen	Sil	Usuń
+Copy	复制	コピー	복사	Copier	Kopieren	Copiar	Copia	Copiar	Копировать	Копіювати	Kopiëren	Kopyala	Kopiuj
+Paste	粘贴	貼り付け	붙여넣기	Coller	Einfügen	Pegar	Incolla	Colar	Вставить	Вставити	Plakken	Yapıştır	Wklej
+Cut	剪切	切り取り	잘라내기	Couper	Ausschneiden	Cortar	Taglia	Recortar	Вырезать	Вирізати	Knippen	Kes	Wytnij
+Undo	撤销	元に戻す	실행 취소	Annuler	Rückgängig	Deshacer	Annulla	Desfazer	Отменить	Скасувати	Ongedaan maken	Geri al	Cofnij
+Select all	全选	すべて選択	모두 선택	Tout sélectionner	Alles auswählen	Seleccionar todo	Seleziona tutto	Selecionar tudo	Выделить всё	Вибрати все	Alles selecteren	Tümünü seç	Zaznacz wszystko
+Refresh	刷新	更新	새로 고침	Actualiser	Aktualisieren	Actualizar	Aggiorna	Atualizar	Обновить	Оновити	Vernieuwen	Yenile	Odśwież
+Download	下载	ダウンロード	다운로드	Télécharger	Herunterladen	Descargar	Scarica	Baixar	Скачать	Завантажити	Downloaden	İndir	Pobierz
+Install	安装	インストール	설치	Installer	Installieren	Instalar	Installa	Instalar	Установить	Встановити	Installeren	Yükle	Zainstaluj
+Sign in	登录	ログイン	로그인	Se connecter	Anmelden	Iniciar sesión	Accedi	Entrar	Войти	Увійти	Aanmelden	Giriş yap	Zaloguj się
+Sign out	退出登录	ログアウト	로그아웃	Se déconnecter	Abmelden	Cerrar sesión	Esci	Sair	Выйти	Вийти	Afmelden	Çıkış yap	Wyloguj się
+Account	账户	アカウント	계정	Compte	Konto	Cuenta	Account	Conta	Аккаунт	Обліковий запис	Account	Hesap	Konto
+Password	密码	パスワード	비밀번호	Mot de passe	Passwort	Contraseña	Password	Senha	Пароль	Пароль	Wachtwoord	Şifre	Hasło
+Username	用户名	ユーザー名	사용자 이름	Nom d'utilisateur	Benutzername	Nombre de usuario	Nome utente	Nome de usuário	Имя пользователя	Ім’я користувача	Gebruikersnaam	Kullanıcı adı	Nazwa użytkownika
+Start	开始	開始	시작	Démarrer	Starten	Iniciar	Avvia	Iniciar	Начать	Почати	Starten	Başlat	Rozpocznij
+New game	新游戏	ニューゲーム	새 게임	Nouvelle partie	Neues Spiel	Nueva partida	Nuova partita	Novo jogo	Новая игра	Нова гра	Nieuw spel	Yeni oyun	Nowa gra
+Load game	载入游戏	ロード	게임 불러오기	Charger la partie	Spiel laden	Cargar partida	Carica partita	Carregar jogo	Загрузить игру	Завантажити гру	Spel laden	Oyunu yükle	Wczytaj grę
+Main menu	主菜单	メインメニュー	메인 메뉴	Menu principal	Hauptmenü	Menú principal	Menu principale	Menu principal	Главное меню	Головне меню	Hoofdmenu	Ana menü	Menu główne
+Resume	继续	再開	계속하기	Reprendre	Fortsetzen	Reanudar	Riprendi	Retomar	Продолжить	Продовжити	Hervatten	Sürdür	Wznów
+Pause	暂停	一時停止	일시 정지	Pause	Pause	Pausa	Pausa	Pausa	Пауза	Пауза	Pauze	Duraklat	Pauza
+Skip	跳过	スキップ	건너뛰기	Passer	Überspringen	Omitir	Salta	Pular	Пропустить	Пропустити	Overslaan	Atla	Pomiń
+Loading	正在加载	読み込み中	불러오는 중	Chargement	Wird geladen	Cargando	Caricamento	Carregando	Загрузка	Завантаження	Laden	Yükleniyor	Ładowanie
+Retry	重试	再試行	다시 시도	Réessayer	Erneut versuchen	Reintentar	Riprova	Tentar novamente	Повторить	Повторити	Opnieuw proberen	Tekrar dene	Spróbuj ponownie
+Subtitles	字幕	字幕	자막	Sous-titres	Untertitel	Subtítulos	Sottotitoli	Legendas	Субтитры	Субтитри	Ondertitels	Altyazılar	Napisy
+Sound	声音	サウンド	소리	Son	Ton	Sonido	Audio	Som	Звук	Звук	Geluid	Ses	Dźwięk
+Volume	音量	音量	볼륨	Volume	Lautstärke	Volumen	Volume	Volume	Громкость	Гучність	Volume	Ses düzeyi	Głośność
+Graphics	图形	グラフィック	그래픽	Graphismes	Grafik	Gráficos	Grafica	Gráficos	Графика	Графіка	Beeld	Grafikler	Grafika
+Resolution	分辨率	解像度	해상도	Résolution	Auflösung	Resolución	Risoluzione	Resolução	Разрешение	Роздільна здатність	Resolutie	Çözünürlük	Rozdzielczość
+Screen resolution	屏幕分辨率	画面の解像度	화면 해상도	Résolution de l'écran	Bildschirmauflösung	Resolución de pantalla	Risoluzione dello schermo	Resolução de tela	Разрешение экрана	Роздільна здатність екрана	Schermresolutie	Ekran çözünürlüğü	Rozdzielczość ekranu
+Full screen	全屏	全画面表示	전체 화면	Plein écran	Vollbild	Pantalla completa	Schermo intero	Tela cheia	Во весь экран	На весь екран	Volledig scherm	Tam ekran	Pełny ekran
+Display	显示	ディスプレイ	디스플레이	Écran	Anzeige	Pantalla	Schermo	Tela	Экран	Екран	Beeldscherm	Ekran	Ekran
+Sound settings	声音设置	サウンド設定	사운드 설정	Paramètres audio	Soundeinstellungen	Configuración de sonido	Impostazioni audio	Configurações de som	Настройки звука	Налаштування звуку	Geluidsinstellingen	Ses ayarları	Ustawienia dźwięku
+Microphone	麦克风	マイク	마이크	Microphone	Mikrofon	Micrófono	Microfono	Microfone	Микрофон	Мікрофон	Microfoon	Mikrofon	Mikrofon
+Reset	重置	リセット	초기화	Réinitialiser	Zurücksetzen	Restablecer	Ripristina	Redefinir	Сбросить	Скинути	Opnieuw instellen	Sıfırla	Resetuj
+Close window	关闭窗口	ウィンドウを閉じる	창 닫기	Fermer la fenêtre	Fenster schließen	Cerrar ventana	Chiudi finestra	Fechar janela	Закрыть окно	Закрити вікно	Venster sluiten	Pencereyi kapat	Zamknij okno
+Brightness	亮度	明るさ	밝기	Luminosité	Helligkeit	Brillo	Luminosità	Brilho	Яркость	Яскравість	Helderheid	Parlaklık	Jasność
+Display settings	显示设置	ディスプレイ設定	디스플레이 설정	Paramètres d'affichage	Anzeigeeinstellungen	Configuración de pantalla	Impostazioni schermo	Configurações de tela	Параметры экрана	Параметри екрана	Beeldscherminstellingen	Ekran ayarları	Ustawienia ekranu
+Dark mode	深色模式	ダークモード	다크 모드	Mode sombre	Dunkler Modus	Modo oscuro	Modalità scura	Modo escuro	Тёмный режим	Темний режим	Donkere modus	Karanlık mod	Tryb ciemny
+Error	错误	エラー	오류	Erreur	Fehler	Error	Errore	Erro	Ошибка	Помилка	Fout	Hata	Błąd
+Warning	警告	警告	경고	Avertissement	Warnung	Advertencia	Avviso	Aviso	Предупреждение	Попередження	Waarschuwing	Uyarı	Ostrzeżenie
