@@ -11,9 +11,10 @@ namespace YiShi {
     // preference files. Portable users can run this diagnostic themselves.
     internal static class Package {
         static readonly string Root=AppDomain.CurrentDomain.BaseDirectory;
+        // The legacy marker selects the local resource and settings layout. Release status is independent.
         internal static readonly bool Preview=File.Exists(Path.Combine(Root,"preview.tag"));
         internal static bool Lite {get{return !ResourceStore.Has("multi");}}
-        internal static string Edition {get{return (Preview?"六测联网版 R6W":"Windows x64")+" · "+(Lite?"按需安装":"多语种");}}
+        internal static string Edition {get{return ("Windows x64 · "+I18n.T("正式版"))+" · "+(Lite?"按需安装":"多语种");}}
         public static bool Bundled{get{return File.Exists(Path.Combine(Root,"files.sha256"));}}
         public static bool Installed{get{return File.Exists(Path.Combine(Root,"installed.tag"));}}
         static bool ReferencePoint(string path){

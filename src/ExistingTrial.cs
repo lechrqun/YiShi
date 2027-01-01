@@ -23,7 +23,7 @@ namespace YiShi {
                     var parts=line.Split('\t');
                     if(parts.Length!=2||parts[0].Length!=64||!parts[0].All(Uri.IsHexDigit)||parts[1].Length==0)
                         throw new InvalidDataException("旧版本识别清单无效");
-                    result[parts[0]]="六测 "+parts[1];
+                    result[parts[0]]=parts[1]=="1.0.0"||parts[1]=="R6W" ? "一式 1.0.0" : "六测 "+parts[1];
                 }
             }
             return result;
@@ -77,7 +77,7 @@ namespace YiShi {
                 else if(id=="77BE13653196AD94671D7063DB9FA52EFD3AFF7B525EE1DA18A197EE21AE2180")version="六测 R4";
                 else if(id=="88ABBDE02FD4C290CB01AEB4EBB44D403D91BEA9F46E9EE51CE641E4F3DC2E83")version="六测 R3";
                 else if(releases.TryGetValue(id,out version)){}
-                else if(File.Exists(Path.Combine(SetupFlow.Root,"一式.exe")) && id==Digest(Path.Combine(SetupFlow.Root,"一式.exe")))version="六测 R6W";
+                else if(File.Exists(Path.Combine(SetupFlow.Root,"一式.exe")) && id==Digest(Path.Combine(SetupFlow.Root,"一式.exe")))version="一式 "+ClientRelease.Number;
                 else return false;
                 string reference=Path.Combine(app,"resources.path");
                 if(new FileInfo(reference).Length>1536)return false;

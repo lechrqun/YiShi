@@ -854,7 +854,7 @@ namespace YiShi {
             using(var instance=new Mutex(true,@"Local\YiShi.Interactive.1A136B30",out first)){
                 if(!first){
                     if(Package.Preview && !SameInstance()){
-                        MessageBox.Show("另一份一式正在运行。请先从系统托盘或旧版悬浮球菜单退出旧版，再打开六测版。\n原程序、通话和设置均保持不变。","一式 · 六测版",MessageBoxButton.OK,MessageBoxImage.Information);
+                        MessageBox.Show("另一份一式正在运行。请先从系统托盘或悬浮球菜单退出，再打开一式。\n原程序、通话和设置均保持不变。","一式 YiShi",MessageBoxButton.OK,MessageBoxImage.Information);
                         return;
                     }
                     var h=Win.FindWindow(null,Wand.WindowName);

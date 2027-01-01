@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="581" viewBox="0 0 880 581" role="img" aria-labelledby="title description"><title id="title">一式 Windows 桌面端与本地推理架构</title><desc id="description">C# 与 WPF 负责界面和采集，Python 负责文字、语音、翻译和朗读模型，使用匿名管道通信。CPU 可用，另可选 cuBLAS 或 Vulkan 加速。</desc><g font-family="Segoe UI,Microsoft YaHei UI,Microsoft YaHei,PingFang SC,sans-serif"><rect x="1" y="1" width="878" height="579" rx="20" fill="#f3f7f6" stroke="#c9d8d4" stroke-width="1.5"/>
+<rect x="16" y="16" width="848" height="106" rx="13" fill="#112b31" stroke="none" stroke-width="1"/>
+<path d="M46 49 h39 v27 H46 Z M58 85 h16 M66 76 v9 M53 56 h25" fill="none" stroke="#87e4c5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="106" y="57" font-size="25" font-weight="700" fill="#ffffff" text-anchor="start">Windows 桌面端</text>
+<text x="106" y="92" font-size="20" font-weight="600" fill="#b4e9d8" text-anchor="start">C#  ·  WPF  ·  .NET Framework</text>
+<path d="M410 37 V101" fill="none" stroke="#3f5a61" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="442" y="58" font-size="20" font-weight="500" fill="#fafdfc" text-anchor="start">Win32  ·  Windows Runtime  ·  系统 OCR</text>
+<text x="442" y="92" font-size="18" font-weight="500" fill="#cbdedc" text-anchor="start">WASAPI 音频采集  ·  Media Foundation 解码</text>
+<path d="M101 131 V184 M94 177 L101 184 L108 177" fill="none" stroke="#08765e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M779 184 V131 M772 138 L779 131 L786 138" fill="none" stroke="#235ca6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="129" y="165" font-size="19" font-weight="600" fill="#08765e" text-anchor="start">指令、图像与音频</text>
+<rect x="317" y="137" width="246" height="41" rx="20.5" fill="#fff" stroke="#ccdbd8" stroke-width="1"/>
+<text x="440" y="164" font-size="18" font-weight="600" fill="#334d51" text-anchor="middle">进程间通信  ·  匿名管道</text>
+<text x="750" y="165" font-size="19" font-weight="600" fill="#235ca6" text-anchor="end">JSON 结果</text>
+<rect x="16" y="193" width="848" height="305" rx="14" fill="#ffffff" stroke="#cadbd7" stroke-width="1.3"/>
+<text x="39" y="232" font-size="24" font-weight="700" fill="#112b31" text-anchor="start">Python 本地推理</text>
+<text x="839" y="231" font-size="18" font-weight="500" fill="#486766" text-anchor="end">按需加载模型  ·  复用推理进程</text>
+<rect x="36" y="251" width="397" height="101" rx="10" fill="#eaf7f1" stroke="none" stroke-width="1"/>
+<g transform="translate(53 271)">
+<path d="M1 10 V2 H10 M22 2 H31 V10 M31 22 V30 H22 M10 30 H1 V22 M8 11 H24 M8 16 H24 M8 21 H20" fill="none" stroke="#08765e" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="105" y="281" font-size="20" font-weight="700" fill="#08765e" text-anchor="start">图像识别</text>
+<text x="105" y="310" font-size="19" font-weight="600" fill="#112b31" text-anchor="start">PaddleOCR  ·  ONNX Runtime</text>
+<text x="105" y="334" font-size="16" font-weight="400" fill="#466268" text-anchor="start">检测文字区域，识别字词与坐标</text>
+<rect x="447" y="251" width="397" height="101" rx="10" fill="#eef4fc" stroke="none" stroke-width="1"/>
+<g transform="translate(464 271)">
+<path d="M0 15 H4 M5 10 V21 M11 4 V27 M17 0 V31 M23 7 V24 M29 12 V19 M32 15 H35" fill="none" stroke="#235ca6" stroke-width="2.35" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="516" y="281" font-size="20" font-weight="700" fill="#235ca6" text-anchor="start">语音识别</text>
+<text x="516" y="310" font-size="19" font-weight="600" fill="#112b31" text-anchor="start">Silero VAD  ·  Whisper</text>
+<text x="516" y="334" font-size="16" font-weight="400" fill="#466268" text-anchor="start">定位人声，生成带时间信息的字幕</text>
+<rect x="36" y="365" width="397" height="101" rx="10" fill="#eaf7f1" stroke="none" stroke-width="1"/>
+<g transform="translate(53 385)">
+<path d="M1 7 H24 M18 1 L24 7 L18 13 M31 24 H8 M14 18 L8 24 L14 30" fill="none" stroke="#08765e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="105" y="395" font-size="20" font-weight="700" fill="#08765e" text-anchor="start">机器翻译</text>
+<text x="105" y="424" font-size="19" font-weight="600" fill="#112b31" text-anchor="start">OPUS-MT  ·  SMaLL-100</text>
+<text x="105" y="448" font-size="16" font-weight="400" fill="#466268" text-anchor="start">SentencePiece 分词，CTranslate2 推理</text>
+<rect x="447" y="365" width="397" height="101" rx="10" fill="#eef4fc" stroke="none" stroke-width="1"/>
+<g transform="translate(464 385)">
+<path d="M1 11 H8 L16 4 V28 L8 21 H1 Z M21 10 Q27 16 21 22 M26 5 Q37 16 26 27" fill="none" stroke="#235ca6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="516" y="395" font-size="20" font-weight="700" fill="#235ca6" text-anchor="start">语音合成</text>
+<text x="516" y="424" font-size="19" font-weight="600" fill="#112b31" text-anchor="start">Kokoro  ·  Supertonic 3</text>
+<text x="516" y="448" font-size="16" font-weight="400" fill="#466268" text-anchor="start">人物语音可选 qwentts.cpp 与 ggml</text>
+<text x="40" y="546" font-size="20" font-weight="700" fill="#112b31" text-anchor="start">本机计算</text>
+<path d="M152 525 v28" fill="none" stroke="#b6ccca" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="176" y="546" font-size="20" font-weight="600" fill="#112b31" text-anchor="start">CPU</text>
+<text x="243" y="546" font-size="17" font-weight="500" fill="#466268" text-anchor="start">默认可用</text>
+<path d="M341 525 v28" fill="none" stroke="#b6ccca" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="365" y="546" font-size="20" font-weight="600" fill="#112b31" text-anchor="start">cuBLAS</text>
+<text x="456" y="546" font-size="17" font-weight="500" fill="#466268" text-anchor="start">听译加速</text>
+<path d="M558 525 v28" fill="none" stroke="#b6ccca" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="583" y="546" font-size="20" font-weight="600" fill="#112b31" text-anchor="start">Vulkan</text>
+<text x="666" y="546" font-size="17" font-weight="500" fill="#466268" text-anchor="start">人物语音加速</text></g></svg>

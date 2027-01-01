@@ -284,7 +284,7 @@ namespace YiShi {
             WindowStartupLocation=WindowStartupLocation.CenterScreen;
             Width=Math.Min(706,SystemParameters.WorkArea.Width-22);Height=Math.Min(742,SystemParameters.WorkArea.Height-24);
             var hero=U.Row(new UIElement[]{new Studio.StudioMark{Width=43,Height=43},U.Stack(U.Line("安装一式",24,U.Main,true),U.Gap(4),
-                U.Line((Package.Preview?"六测联网版 R6W  ·  Windows x64":"Windows x64")+"    ·    "+ClientRelease.Number+"    ·    GPL-3.0-only",12.4,U.Soft))},58,0);
+                U.Line("Windows x64  ·  "+I18n.T("正式版")+"    ·    "+ClientRelease.Number+"    ·    GPL-3.0-only",12.4,U.Soft))},58,0);
             levels=U.Stack();mode=initialMode=choice;
             appDir=PathBox(SetupFlow.DefaultApp);assetDir=PathBox(SetupFlow.DefaultData);
             var location=U.B(U.Stack(Location("软件位置",appDir,false),U.Gap(10),Location("资源位置",assetDir,true),
@@ -379,7 +379,7 @@ namespace YiShi {
             if(found==null)BrowseExisting();else SetExisting(found);
         }
         void BrowseExisting(){
-            var dlg=new Microsoft.Win32.OpenFileDialog{Title="选择已安装的一式四测、五测或六测",Filter="一式程序|一式.exe",CheckFileExists=true};
+            var dlg=new Microsoft.Win32.OpenFileDialog{Title="选择已安装的一式",Filter="一式程序|一式.exe",CheckFileExists=true};
             if(dlg.ShowDialog(this)==true)SetExisting(Path.GetDirectoryName(dlg.FileName));
         }
         internal void SetExisting(string root){

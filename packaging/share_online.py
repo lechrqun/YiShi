@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-only
-"""Produce local trial media with corresponding source only. No network or upload."""
+"""Package distributions with the corresponding source. No network or upload."""
 import argparse, hashlib, json, os, plistlib, zipfile
 from pathlib import Path
 R=Path(__file__).resolve().parents[1]
@@ -12,7 +12,7 @@ def code_paths(mac=False):
                'mac/embedded/*','mac/voice/*.py','mac/voice/*.cpp','mac/voice/*.json',
                'src/StudyPhrases.cs','src/translate.py','src/glossary.tsv','src/lessons.tsv','src/phrases.tsv','src/voice.py',
                'tests/mac_native_inventory.py','tests/isolated_trial/mac-player.cjs']
-    windows=['README.md','docs/*.md','docs/*.tsv','docs/images/*.png','tests/*.py','build.ps1','packaging/build-voice-backends.ps1','packaging/voice-vulkan.cpp','docs/GPU.md','src/*.cs','src/*.py','src/*.hlsl','src/*.txt','src/*.ico','src/*.tsv','src/*.manifest',
+    windows=['README.md','docs/*.md','docs/*.tsv','docs/images/*.png','docs/images/*.svg','tests/*.py','build.ps1','packaging/build-voice-backends.ps1','packaging/voice-vulkan.cpp','docs/GPU.md','src/*.cs','src/*.py','src/*.hlsl','src/*.txt','src/*.ico','src/*.tsv','src/*.manifest',
              'src/Catalog/*.png','packaging/使用说明.txt','packaging/ShaderBuild.cs','packaging/build-online.ps1',
              'packaging/local-setup.ps1','packaging/make-update.ps1','packaging/SetupChoices.nsi','packaging/netassets.py','packaging/pinned-runtime.json',
              'tests/*.dev.cs','tests/call_digits.py','tests/greeting_v.py','tests/greeting_call_v.py','tests/reader_v.py','tests/screen_english.py','tests/lesson_timbre.py','tests/adapter_policy.py','tests/compute_policy.py','tests/pause_checks.py','tests/stream_timing.py','tests/online_runtime.py','tests/rail_departure.py','tests/isolated_trial/Test.cs','tests/isolated_trial/WinTest.cs','tests/isolated_trial/isolated.py']

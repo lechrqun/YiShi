@@ -69,7 +69,18 @@ try {
     $output=Join-Path $shaderStage "Swords.cso"
     [YiShiShaderBuild]::Compile("$PSScriptRoot\src\Swords.hlsl","Paint",$output)
     $argsList+="/resource:$output,YiShi.Swords.cso"
-    & "$net\csc.exe" /nologo /optimize+ /unsafe /platform:x64 /codepage:65001 @refs @argsList @src
+    if($Dev){
+        # The larger test suite can exceed the Windows command-line limit in a deep checkout.
+        $response=Join-Path $shaderStage 'dev-sources.rsp'
+        try {
+            [IO.File]::WriteAllLines($response,[string[]]@($src | ForEach-Object { '"'+$_+'"' }),[Text.UTF8Encoding]::new($true))
+            & "$net\csc.exe" /nologo /optimize+ /unsafe /platform:x64 /codepage:65001 @refs @argsList "@$response"
+        } finally {
+            if (Test-Path -LiteralPath $response) { Remove-Item -LiteralPath $response -Force }
+        }
+    } else {
+        & "$net\csc.exe" /nologo /optimize+ /unsafe /platform:x64 /codepage:65001 @refs @argsList @src
+    }
     if($LASTEXITCODE -ne 0){ throw "C# build failed" }
 } finally {
     foreach($fn in "Scene","Develop","Mirror.Scene","Mirror.Develop","Swords"){

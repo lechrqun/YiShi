@@ -4,7 +4,7 @@
 param([Parameter(Mandatory)][string]$Build,[Parameter(Mandatory)][string]$OutputDirectory,
       [Parameter(Mandatory)][string]$PrivateKey)
 $ErrorActionPreference='Stop'
-$stage=(Resolve-Path -LiteralPath (Join-Path $Build '六测')).Path
+$stage=(Resolve-Path -LiteralPath (Join-Path $Build 'Windows-x64')).Path
 $version=[Reflection.AssemblyName]::GetAssemblyName((Join-Path $stage '一式.exe')).Version.ToString(3)
 $tag="v$version"
 $target=[IO.Path]::GetFullPath($OutputDirectory)

@@ -1,10 +1,28 @@
 # <img src="docs/images/yishi.png" alt="一式图标" width="44" height="44" align="absmiddle"> 一式 YiShi
 
-**在原来的位置读译文。没听清的那一句，点一下再听。**
+**一式 1.0.0 · 首个正式版**　·　Windows x64　·　GPL-3.0-only
 
-一式是 Windows 上的翻译与听力工具。它能把网页、截图和菜单里的译文放回原位，为电影和网课生成双语字幕，也能翻译输入框里的草稿和通话中的声音。
+**看外文，译文就在原位。听外语，没听清的那一句，点一下再听。**
 
-**[下载 Windows x64 版](https://github.com/lechrqun/YiShi/releases)**　·　[第一次使用](docs/联网版.md)　·　[全部功能](docs/功能一览.md)　·　[技术与隐私](docs/技术与隐私.md)
+一式把屏幕翻译、输入翻译、双语字幕、通话译声和点词跟读放在同一个桌面工具里。装好中英资源，断网也能自动判断中英文方向。
+
+**[下载 Windows 安装器](https://github.com/lechrqun/YiShi/releases/latest/download/YiShi-Setup-R6W.exe)**　·　[下载页与校验值](https://github.com/lechrqun/YiShi/releases/latest)　·　[第一次使用](docs/联网版.md)　·　[全部功能](docs/功能一览.md)　·　[技术与隐私](docs/技术与隐私.md)
+
+## 技术架构
+
+一式采用**桌面客户端与本地推理进程分离的架构**。C# 和 WPF 管理窗口、取词、音频设备和字幕显示。Python 按需加载模型，连续翻译时复用进程。两端通过匿名管道传递 JSON 指令、图像和音频数据。
+
+[![一式本地架构图。Windows 桌面端通过匿名管道连接 Python 推理进程，调用图像识别、语音识别、机器翻译和语音合成模型。](docs/images/architecture.png)](docs/images/architecture.svg)
+
+| 从一个动作看实现 | 技术路径与源码 |
+| --- | --- |
+| **框选一段英文** | [系统 OCR](src/Screen.cs) 或 [PaddleOCR](src/vision.py) 提供文字和坐标。[上下文判断](src/ScreenContext.cs) 结合邻行、原图笔画和中英混排信息区分正文、例词与控件。[排版模块](src/LineFit.cs) 把译文放回原来的区域。 |
+| **翻译整段文字** | [本地翻译引擎](src/translate.py) 通过 SentencePiece 切分词元，由 CTranslate2 运行中英双向 OPUS-MT 或多语种 SMaLL-100。网址、数字、型号和代码会单独判断。 |
+| **给视频加双语字幕** | [Windows 音频采集](src/CoreSound.cs) 或[本地媒体解码](src/ListeningFile.cs)取得声音。Silero VAD 判断人声区间，Whisper 识别语句。字幕保留时序，可以回听、定位和导出。 |
+| **用另一种语言开口** | [语音合成](src/voice.py) 支持 Kokoro、Supertonic 3 和可选的[人物声音](src/natural_zh.py)。发出译声前核对应用和虚拟线路，停发后由你选择是否恢复原声。 |
+| **连续使用与显卡加速** | [进程管理](src/Engine.cs) 负责复用、超时和回收。CPU 可独立运行。听译可选 NVIDIA cuBLAS，人物声音可选 Vulkan，两条[加速路径](docs/GPU.md)分别检测。 |
+
+[进程通信与源码索引](docs/技术与隐私.md#进程如何协作)　·　[编译与验收](docs/开发与验收.md)　·　[模型清单](models.lock.json)　·　[组件许可](notices/README.md)
 
 ## 翻译前后
 
@@ -18,7 +36,7 @@
 
 ## 第一次使用
 
-1. 从 [Releases](https://github.com/lechrqun/YiShi/releases) 下载 `YiShi-Setup-R6W.exe`。这是 **1.0.0 R6W 候选版**，安装器尚未签名。请先[核对文件](docs/联网版.md#下载安装)，保留系统安全保护。
+1. 从 [Releases](https://github.com/lechrqun/YiShi/releases) 下载 `YiShi-Setup-R6W.exe`。安装器尚未提供 Windows 数字签名。请先[核对文件](docs/联网版.md#下载安装)，保留系统安全保护。
 2. 看网页、写消息、读中英文，选 **轻量中英**。还要听网课、看电影或看通话字幕，选 **中英通话**。模型在安装时按需下载。
 3. 打开一页外文，按 `Ctrl + Alt + R` 框住正文，按 `Ctrl + Alt + T` 翻译。再按一次就能看回原文。找不到悬浮球时，按 `Ctrl + Alt + H`。
 
